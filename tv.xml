@@ -412,55 +412,21 @@
 		<display-name lang="en">Hits Movies</display-name>
 		<icon src="https://www.visionplus.id/images/repository/783/522783-LOGO-s.png"/>
 	</channel>
-	<programme start="20261127224500 +0000" stop="20261128002000 +0000" channel="CelestialMovies">
-		<title lang="en">Perfect Girls</title>
-		<desc lang="en">Chi akan mewarisi kekayaan kakeknya yang tengah sekarat dengan satu syarat, yaitu ia harus menikah dalam waktu sebulan. Jika tidak, warisan tersebut akan diberikan kepada sang paman yang bernama Robert.</desc>
-	</programme>
 	<programme start="20261128002000 +0000" stop="20261128022000 +0000" channel="CelestialMovies">
 		<title lang="en">Flying Swords Of Dragon Gate</title>
 		<desc lang="en">Berlatar tiga tahun setelah Dragon Inn, pemilik penginapan Jade telah menghilang dan sebuah penginapan baru telah bangkit dari reruntuhan - penginapan yang dikelola oleh para perampok yang menyamar sebagai warga negara yang taat hukum, yang berharap untuk menggali kota hilang yang legendaris yang terkubur di gurun.</desc>
-	</programme>
-	<programme start="20261128022000 +0000" stop="20261128035500 +0000" channel="CelestialMovies">
-		<title lang="en">Mr. Vampire 3</title>
-		<desc lang="en">Seorang pendeta Tao dan para pendamping rohnya harus berpisah setelah ia memutuskan untuk membantu seorang pemburu vampir, yang ingin mengalahkan seorang penyihir jahat dan para pengikutnya.</desc>
 	</programme>
 	<programme start="20261128035500 +0000" stop="20261128052500 +0000" channel="CelestialMovies">
 		<title lang="en">The Monkey Is Back</title>
 		<desc lang="en">Monyet Batu, memberikan harapan kepada seorang gadis kecil nan putus asa. Namun, Monyet Batu dikalahkan dalam pertempuran melawan Dewa Perang bermata tiga, yang membuatnya kehilangan kekuatan dan jatuh ke dunia fana.</desc>
 	</programme>
-	<programme start="20261128052500 +0000" stop="20261128070500 +0000" channel="CelestialMovies">
-		<title lang="en">Prince Charming</title>
-		<desc lang="en">Chen Li Pin, putra dari pengusaha yang culun, mendapat kekecewaan usai mencari jodoh di Hawaii bersama temannya. Kemudian, secara tak sengaja mereka terjebak dalam sebuah pertukaran identitas yang kacau.</desc>
-	</programme>
 	<programme start="20261128070500 +0000" stop="20261128082500 +0000" channel="CelestialMovies">
 		<title lang="en">Dragon Master: Dragon Spell</title>
 		<desc lang="en">Raja Naga dikunci dalam segel oleh Tuan Naga selama 500 tahun, dan putri sang Raja harus kembali ke masa lalu guna membunuh Tuan Naga saat mengetahui bahwa keduanya adalah teman dekat di masa lalu.</desc>
 	</programme>
-	<programme start="20261128082500 +0000" stop="20261128100000 +0000" channel="CelestialMovies">
-		<title lang="en">My Darling Genie</title>
-	</programme>
-	<programme start="20261128100000 +0000" stop="20261128113000 +0000" channel="CelestialMovies">
-		<title lang="en">Teenage Dreamers</title>
-	</programme>
-	<programme start="20261128113000 +0000" stop="20261128130000 +0000" channel="CelestialMovies">
-		<title lang="en">The Bare-Footed Kid (Celestial Movies)</title>
-		<desc lang="en">Seorang pemuda tiba di kota untuk bekerja dengan teman mendiang sang ayah. Ketika toko pewarna mereka dibakar oleh seorang pemimpin geng setempat, ia memutuskan untuk melawan demi melindungi dan menyelamatkan toko.</desc>
-	</programme>
-	<programme start="20261128130000 +0000" stop="20261128151000 +0000" channel="CelestialMovies">
-		<title lang="en">Shaolin (Celestial Movies)</title>
-		<desc lang="en">Setelah menyergap dan membunuh musuh bebuyutannya, namun kehilangan segalanya dalam proses itu, panglima perang Hou Jie yang putus asa mencari penebusan dengan berlindung di sebuah biara Shaolin.</desc>
-	</programme>
-	<programme start="20261128151000 +0000" stop="20261128164000 +0000" channel="CelestialMovies">
-		<title lang="en">Sixty Million Dollar Man</title>
-		<desc lang="en">Seorang playboy kaya tewas akibat diledakkan oleh seorang gangster ketika ia menggoda istri gangster tersebut. Melalui serangkaian kejadian, profesornya membuatkan tubuh sintetis yang memungkinkannya untuk berubah menjadi apa pun yang diinginkannya.</desc>
-	</programme>
 	<programme start="20261128164000 +0000" stop="20261128181000 +0000" channel="CelestialMovies">
 		<title lang="en">Fist Of Legend</title>
 		<desc lang="en">Saat belajar di Jepang, Chen Zhen menemukan beberapa pelajar asal Tiongkok menghilang dan tanpa sengaja mengungkap sejumlah konspirasi kelompok Naga Hitam.</desc>
-	</programme>
-	<programme start="20261128181000 +0000" stop="20261128202500 +0000" channel="CelestialMovies">
-		<title lang="en">Let The Bullets Fly</title>
-		<desc lang="en">Di Cina tahun 1920-an, seorang bandit tiba di kota provinsi terpencil dengan menyamar sebagai wali kota baru, di mana ia berhadapan dengan bangsawan lokal yang kejam.</desc>
 	</programme>
 	<programme start="20261128202500 +0000" stop="20261128220000 +0000" channel="CelestialMovies">
 		<title lang="en">Ghost Wedding</title>
@@ -576,57 +542,6 @@
 	<programme start="20261130155500 +0000" stop="20261130173000 +0000" channel="CelestialMovies">
 		<title lang="en">Face To Face</title>
 		<desc lang="en">Tamotsu tewas dalam sebuah kecelakaan ski. Kemudian, teman sekamarnya, Yoshio, menikahi istrinya serta mewarisi seluruh kekayaannya. Namun, segalanya berubah sejak Yoshio bertemu seorang pria tua di pemakaman Tamotsu.</desc>
-	</programme>
-	<programme start="20261127235000 +0000" stop="20261128012500 +0000" channel="CCM">
-		<title lang="en">The Iron Buddha</title>
-		<desc lang="en">Setelah seorang pemerkosa keji membunuh sang guru dan seluruh klannya, Si Buddha Besi bertekad untuk membalas dendam. Namun tentu saja, ia membutuhkan sebuah pedang sakti.</desc>
-	</programme>
-	<programme start="20261128012500 +0000" stop="20261128030000 +0000" channel="CCM">
-		<title lang="en">The Big Sting</title>
-		<desc lang="en">Tiga sekawan menemukan sebuah artefak langka, tapi mereka diracun oleh Nyonya Wu yang ingin mencurinya. Sebelum tewas, ketiganya meminta istri mereka berjanji guna melatih anak mereka untuk mengambilnya kembali.</desc>
-	</programme>
-	<programme start="20261128030000 +0000" stop="20261128043000 +0000" channel="CCM">
-		<title lang="en">Killers Five</title>
-		<desc lang="en">Seorang putri bangsawan diculik oleh bandit Golden Dragon Hill yang terkenal kejam. Seorang pendekar pedang bernama Yue Zhen Bei ditugaskan untuk menyelamatkannya, dan ia menghadapi banyak bahaya dalam perjalanannya.</desc>
-	</programme>
-	<programme start="20261128043000 +0000" stop="20261128060500 +0000" channel="CCM">
-		<title lang="en">The Butterfly Chalice</title>
-		<desc lang="en">Ahli film laga Chang Cheh menceritakan kisah tentang Chin Feng yang bertemu dengan gadis cantik bernama Ting Hung saat tengah melarikan diri, setelah ia tak sengaja membunuh seorang pengganggu yang sombong.</desc>
-	</programme>
-	<programme start="20261128060500 +0000" stop="20261128074500 +0000" channel="CCM">
-		<title lang="en">The Proud Youth</title>
-		<desc lang="en">Ling Hu Chong, murid klan Huashan, ditugaskan untuk mencari penerus 'The Proud One'. Ling merasa Ying adalah orang yang tepat, tetapi ia menemukan bahwa Ying adalah putri dari pemimpin klan jahat.</desc>
-	</programme>
-	<programme start="20261128074500 +0000" stop="20261128092000 +0000" channel="CCM">
-		<title lang="en">Sweet And Wild</title>
-		<desc lang="en">Hsiao Fang adalah seorang gadis yang tidak takut untuk melawan para preman. Sayangnya, ia mengira Ma Ta-hai yang tampan sebagai salah satu preman itu. Keduanya saling tertarik, namun mereka menolak untuk mengakuinya.</desc>
-	</programme>
-	<programme start="20261128092000 +0000" stop="20261128110000 +0000" channel="CCM">
-		<title lang="en">The Reckless Cricket</title>
-	</programme>
-	<programme start="20261128110000 +0000" stop="20261128130000 +0000" channel="CCM">
-		<title lang="en">The Last Tempest</title>
-		<desc lang="en">Sekuel dari The Empress Dowager ini melanjutkan kisah Kaisar Guangxu dan Ibu Suri Cixi. Terlepas dari penobatan Guangxu sebagai raja, kemampuannya untuk memerintah secara efektif dibayangi oleh kekuatan Cixi.</desc>
-	</programme>
-	<programme start="20261128130000 +0000" stop="20261128143000 +0000" channel="CCM">
-		<title lang="en">The Land Of Many Perfumes</title>
-		<desc lang="en">Biksu Tang San Zang, siluman kera, siluman babi, dan Sha Wu Jing berada di Womanland, tempat para wanita melahirkan bayi perempuan dengan meminum mata air ajaib.</desc>
-	</programme>
-	<programme start="20261128143000 +0000" stop="20261128160500 +0000" channel="CCM">
-		<title lang="en">Melody Of Love</title>
-		<desc lang="en">Kisah asmara yang mempesona ini bercerita tentang tiga dokter yang mengejar tiga gadis cantik di era musik 'a-go-go' pada tahun '70-an.</desc>
-	</programme>
-	<programme start="20261128160500 +0000" stop="20261128181000 +0000" channel="CCM">
-		<title lang="en">The Brave Archer</title>
-		<desc lang="en">Guo Jing bertemu Huang Rong dan mereka jatuh cinta. Di saat yang sama, Ouyang Ke melamar Huang Rong, sehingga ayah Huang mengatur sebuah duel untuk kedua pria tersebut.</desc>
-	</programme>
-	<programme start="20261128181000 +0000" stop="20261128200000 +0000" channel="CCM">
-		<title lang="en">The Shepherd Girl</title>
-		<desc lang="en">The Shepherd Girl, drama musikal tahun 1963 karya Shaw Brothers! Di film ini, Julie Yeh Feng berperan sebagai Hsiu Hsiu, gadis penggembala cantik yang jatuh cinta pada pelaut tampan bernama Liu Ta-lung.</desc>
-	</programme>
-	<programme start="20261128200000 +0000" stop="20261128213500 +0000" channel="CCM">
-		<title lang="en">Super Inframan</title>
-		<desc lang="en">Seorang peneliti muda berubah menjadi Inframan bertangan petir demi melawan Ibu Putri Naga yang bangun dari hibernasi untuk menaklukkan bumi bersama dengan pasukan monster mutannya.</desc>
 	</programme>
 	<programme start="20261128213500 +0000" stop="20261128230000 +0000" channel="CCM">
 		<title lang="en">The Bride From Hell</title>
@@ -755,48 +670,18 @@
 		<title lang="en">The Rescue</title>
 		<desc lang="en">Sebuah keadaan darurat terjadi yang dapat menyebabkan anjungan pengeboran lepas pantai terbalik dan tenggelam. Unit Tanggap Darurat pun berpacu melawan waktu dalam misi penyelamatan penuh ledakan nan berbahaya ini.</desc>
 	</programme>
-	<programme start="20261127232000 +0000" stop="20261128010000 +0000" channel="TVNMovies">
-		<title lang="en">The Ultimate Duo</title>
-		<desc lang="en">Seorang detektif senior yang sering membuat masalah dan detektif pemula kaya raya melakukan perjalanan dinas ke Seoul untuk menyelidiki kembali kasus pembunuhan misterius.</desc>
-	</programme>
 	<programme start="20261128010000 +0000" stop="20261128030500 +0000" channel="TVNMovies">
 		<title lang="en">Life Is Beautiful</title>
 		<desc lang="en">Se-yeon, yang mengabdikan seluruh hidupnya untuk keluarganya, tiba-tiba menderita penyakit yang sangat parah. Kini, ia bertekad untuk menjalani hidup dengan baik dan mencari cinta pertamanya dengan bantuan suaminya.</desc>
 	</programme>
-	<programme start="20261128030500 +0000" stop="20261128043500 +0000" channel="TVNMovies">
-		<title lang="en">Fist &amp; Furious</title>
-	</programme>
 	<programme start="20261128043500 +0000" stop="20261128062000 +0000" channel="TVNMovies">
 		<title lang="en">Nocturnal</title>
-	</programme>
-	<programme start="20261128062000 +0000" stop="20261128080000 +0000" channel="TVNMovies">
-		<title lang="en">The Ghost Game</title>
-	</programme>
-	<programme start="20261128080000 +0000" stop="20261128100000 +0000" channel="TVNMovies">
-		<title lang="en">My Puppy (tvN Movies)</title>
-		<desc lang="en">Seorang calon pengantin pria pergi bersama temannya guna mencari pemilik baru untuk anak anjingnya.</desc>
 	</programme>
 	<programme start="20261128100000 +0000" stop="20261128114000 +0000" channel="TVNMovies">
 		<title lang="en">Escape</title>
 	</programme>
-	<programme start="20261128114000 +0000" stop="20261128140000 +0000" channel="TVNMovies">
-		<title lang="en">The Witch: The Other One (tvN Movies)</title>
-		<desc lang="en">Setelah melarikan diri dari laboratorium terpencil, seorang gadis muda dengan kekuatan luar biasa mendapati dirinya dalam pelarian dari beberapa organisasi misterius, mencari perlindungan dengan seorang wanita dan adik laki-lakinya.</desc>
-	</programme>
-	<programme start="20261128140000 +0000" stop="20261128161000 +0000" channel="TVNMovies">
-		<title lang="en">Best Friend (tvN Movies)</title>
-		<desc lang="en">Seorang pemimpin partai oposisi di Korea Selatan pada era 1980-an berjuang untuk mengungguli pemerintah, tanpa menyadari bahwa sebuah tim pengintai telah ditempatkan di rumah sebelah untuk mengawasi gerak-geriknya. Kisah ini diangkat dari kehidupan Kim Dae-jung, Presiden Korea Selatan ke-8.</desc>
-	</programme>
-	<programme start="20261128161000 +0000" stop="20261128180500 +0000" channel="TVNMovies">
-		<title lang="en">Ditto</title>
-		<desc lang="en">Ditto mengisahkan seorang mahasiswa teknik di sebuah universitas bernama Kim Yong. Dia mulai masuk kuliah tahun 1995, namun harus cuti hingga tahun 1999 karena menjalani wajib militer. Suatu hari, Yong menemukan sebuah radio antik yang bisa terhubung dengan masa depan. Yong berkomunikasi dengan Kim Mu-Nee, seorang mahasiswi yang hidup dimasa sekarang, berkuliah di jurusan sosiologi. Komunikasi dari dua periode berbeda ini membuat kisah hidup mereka terungkap satu sama lain.</desc>
-	</programme>
 	<programme start="20261128180500 +0000" stop="20261128200500 +0000" channel="TVNMovies">
 		<title lang="en">I, The Executioner</title>
-	</programme>
-	<programme start="20261128200500 +0000" stop="20261128220500 +0000" channel="TVNMovies">
-		<title lang="en">The Childe</title>
-		<desc lang="en">Marco, seorang petinju yang lahir dari ayah Korea dan ibu Filipina. Akibat kesulitan keuangan dan ibu yang sakit-sakitan, Marco memutuskan pergi ke Korea Selatan untuk mencari keberadaan sang ayah yang sejak kecil meninggalkannya. Setibanya di Korea Selatan, Marco mendadak menjadi buronan seorang pria misterius dan sekelompok orang jahat yang tak pernah berhenti mengejarnya.</desc>
 	</programme>
 	<programme start="20261128220500 +0000" stop="20261128235500 +0000" channel="TVNMovies">
 		<title lang="en">The Woman In The White Car</title>
@@ -886,15 +771,8 @@
 		<title lang="en">Best Friend</title>
 		<desc lang="en">Seorang pemimpin partai oposisi di Korea Selatan pada era 1980-an berjuang untuk mengungguli pemerintah, tanpa menyadari bahwa sebuah tim pengintai telah ditempatkan di rumah sebelah untuk mengawasi gerak-geriknya. Kisah ini diangkat dari kehidupan Kim Dae-jung, Presiden Korea Selatan ke-8.</desc>
 	</programme>
-	<programme start="20261127230000 +0000" stop="20261128013000 +0000" channel="ZeeBioskop">
-		<title lang="en">Madaari</title>
-	</programme>
 	<programme start="20261128013000 +0000" stop="20261128020000 +0000" channel="ZeeBioskop">
 		<title lang="en">Song Fillers</title>
-	</programme>
-	<programme start="20261128020000 +0000" stop="20261128050000 +0000" channel="ZeeBioskop">
-		<title lang="en">Judgementall Hai Kya</title>
-		<desc lang="en">Seorang pengisi suara bernama Bobby yang dihantui oleh suatu trauma masa kecil menyewakan sebagian rumahnya kepada Keshav dan Rima. Namun, ia sering memata-matai mereka karena merasa curiga terhadap Keshav.</desc>
 	</programme>
 	<programme start="20261128050000 +0000" stop="20261128080000 +0000" channel="ZeeBioskop">
 		<title lang="en">Gangubai Kathiawadi</title>
@@ -4123,282 +4001,6 @@
 		<title lang="en">Barbapapa: Big Happy Family!</title>
 		<desc lang="en">Kembalinya keluarga paling populer di dunia ke layar kaca dunia. Barbapapa - Satu keluarga besar yang bahagia. Rutinitas tidak ada dalam kehidupan keluarga Barbapapa: setiap hari adalah petualangan menyenangkan yang penuh kejutan.</desc>
 	</programme>
-	<programme start="20261128000000 +0000" stop="20261128001500 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 15</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128001500 +0000" stop="20261128003000 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 16</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128003000 +0000" stop="20261128004500 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 17</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128004500 +0000" stop="20261128010000 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 18</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128010000 +0000" stop="20261128011500 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 19</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128011500 +0000" stop="20261128013000 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 20</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128013000 +0000" stop="20261128014500 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 21</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128014500 +0000" stop="20261128020000 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 22</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128020000 +0000" stop="20261128021500 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 23</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128021500 +0000" stop="20261128023000 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 24</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128023000 +0000" stop="20261128024500 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 25</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128024500 +0000" stop="20261128030000 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 26</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128030000 +0000" stop="20261128031500 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 27</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128031500 +0000" stop="20261128033000 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 28</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128033000 +0000" stop="20261128034500 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 29</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128034500 +0000" stop="20261128040000 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 30</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128040000 +0000" stop="20261128043000 +0000" channel="ZooMoo">
-		<title lang="en">Splash And Bubbles S1, Ep 21</title>
-	</programme>
-	<programme start="20261128043000 +0000" stop="20261128050000 +0000" channel="ZooMoo">
-		<title lang="en">Splash And Bubbles S1, Ep 22</title>
-	</programme>
-	<programme start="20261128050000 +0000" stop="20261128053000 +0000" channel="ZooMoo">
-		<title lang="en">Splash And Bubbles S1, Ep 23</title>
-	</programme>
-	<programme start="20261128053000 +0000" stop="20261128060000 +0000" channel="ZooMoo">
-		<title lang="en">Splash And Bubbles S1, Ep 24</title>
-	</programme>
-	<programme start="20261128060000 +0000" stop="20261128061500 +0000" channel="ZooMoo">
-		<title lang="en">Counting With Paula S5, Ep 51</title>
-	</programme>
-	<programme start="20261128061500 +0000" stop="20261128063000 +0000" channel="ZooMoo">
-		<title lang="en">Counting With Paula S5, Ep 52</title>
-	</programme>
-	<programme start="20261128063000 +0000" stop="20261128064500 +0000" channel="ZooMoo">
-		<title lang="en">Counting With Paula S5, Ep 53</title>
-	</programme>
-	<programme start="20261128064500 +0000" stop="20261128070000 +0000" channel="ZooMoo">
-		<title lang="en">Counting With Paula S5, Ep 54</title>
-	</programme>
-	<programme start="20261128070000 +0000" stop="20261128071500 +0000" channel="ZooMoo">
-		<title lang="en">Counting With Paula S5, Ep 55</title>
-	</programme>
-	<programme start="20261128071500 +0000" stop="20261128073000 +0000" channel="ZooMoo">
-		<title lang="en">Counting With Paula S5, Ep 56</title>
-	</programme>
-	<programme start="20261128073000 +0000" stop="20261128074500 +0000" channel="ZooMoo">
-		<title lang="en">Counting With Paula S5, Ep 57</title>
-	</programme>
-	<programme start="20261128074500 +0000" stop="20261128080000 +0000" channel="ZooMoo">
-		<title lang="en">Counting With Paula S5, Ep 58</title>
-	</programme>
-	<programme start="20261128080000 +0000" stop="20261128081500 +0000" channel="ZooMoo">
-		<title lang="en">Leo: Wildlife Ranger S1, Ep 49</title>
-		<desc lang="en">Junior Wildlife Rangers, Leo dan Katie, bersama dengan anjing peliharaan mereka, Hero, bekerja sama dengan lembaga kesejahteraan hewan setempat untuk menyelamatkan dan melindungi satwa liar di hutan beton milik Singapura.</desc>
-	</programme>
-	<programme start="20261128081500 +0000" stop="20261128083000 +0000" channel="ZooMoo">
-		<title lang="en">Leo: Wildlife Ranger S1, Ep 50</title>
-		<desc lang="en">Junior Wildlife Rangers, Leo dan Katie, bersama dengan anjing peliharaan mereka, Hero, bekerja sama dengan lembaga kesejahteraan hewan setempat untuk menyelamatkan dan melindungi satwa liar di hutan beton milik Singapura.</desc>
-	</programme>
-	<programme start="20261128083000 +0000" stop="20261128084500 +0000" channel="ZooMoo">
-		<title lang="en">Leo: Wildlife Ranger S1, Ep 51</title>
-		<desc lang="en">Junior Wildlife Rangers, Leo dan Katie, bersama dengan anjing peliharaan mereka, Hero, bekerja sama dengan lembaga kesejahteraan hewan setempat untuk menyelamatkan dan melindungi satwa liar di hutan beton milik Singapura.</desc>
-	</programme>
-	<programme start="20261128084500 +0000" stop="20261128090000 +0000" channel="ZooMoo">
-		<title lang="en">Leo: Wildlife Ranger S1, Ep 52</title>
-		<desc lang="en">Junior Wildlife Rangers, Leo dan Katie, bersama dengan anjing peliharaan mereka, Hero, bekerja sama dengan lembaga kesejahteraan hewan setempat untuk menyelamatkan dan melindungi satwa liar di hutan beton milik Singapura.</desc>
-	</programme>
-	<programme start="20261128090000 +0000" stop="20261128091500 +0000" channel="ZooMoo">
-		<title lang="en">Leo: Wildlife Ranger S1, Ep 53</title>
-		<desc lang="en">Junior Wildlife Rangers, Leo dan Katie, bersama dengan anjing peliharaan mereka, Hero, bekerja sama dengan lembaga kesejahteraan hewan setempat untuk menyelamatkan dan melindungi satwa liar di hutan beton milik Singapura.</desc>
-	</programme>
-	<programme start="20261128091500 +0000" stop="20261128093000 +0000" channel="ZooMoo">
-		<title lang="en">Leo: Wildlife Ranger S1, Ep 54</title>
-		<desc lang="en">Junior Wildlife Rangers, Leo dan Katie, bersama dengan anjing peliharaan mereka, Hero, bekerja sama dengan lembaga kesejahteraan hewan setempat untuk menyelamatkan dan melindungi satwa liar di hutan beton milik Singapura.</desc>
-	</programme>
-	<programme start="20261128093000 +0000" stop="20261128094500 +0000" channel="ZooMoo">
-		<title lang="en">Leo: Wildlife Ranger S1, Ep 55</title>
-		<desc lang="en">Junior Wildlife Rangers, Leo dan Katie, bersama dengan anjing peliharaan mereka, Hero, bekerja sama dengan lembaga kesejahteraan hewan setempat untuk menyelamatkan dan melindungi satwa liar di hutan beton milik Singapura.</desc>
-	</programme>
-	<programme start="20261128094500 +0000" stop="20261128100000 +0000" channel="ZooMoo">
-		<title lang="en">Leo: Wildlife Ranger S1, Ep 56</title>
-		<desc lang="en">Junior Wildlife Rangers, Leo dan Katie, bersama dengan anjing peliharaan mereka, Hero, bekerja sama dengan lembaga kesejahteraan hewan setempat untuk menyelamatkan dan melindungi satwa liar di hutan beton milik Singapura.</desc>
-	</programme>
-	<programme start="20261128100000 +0000" stop="20261128101500 +0000" channel="ZooMoo">
-		<title lang="en">ZooMoo's Got Brains S1, Ep 8</title>
-	</programme>
-	<programme start="20261128101500 +0000" stop="20261128103000 +0000" channel="ZooMoo">
-		<title lang="en">ZooMoo's Got Brains S1, Ep 9</title>
-	</programme>
-	<programme start="20261128103000 +0000" stop="20261128104500 +0000" channel="ZooMoo">
-		<title lang="en">ZooMoo's Got Brains S1, Ep 10</title>
-	</programme>
-	<programme start="20261128104500 +0000" stop="20261128110000 +0000" channel="ZooMoo">
-		<title lang="en">ZooMoo's Got Brains S1, Ep 11</title>
-	</programme>
-	<programme start="20261128110000 +0000" stop="20261128111500 +0000" channel="ZooMoo">
-		<title lang="en">Animal All Stars S2, Ep 3</title>
-	</programme>
-	<programme start="20261128111500 +0000" stop="20261128113000 +0000" channel="ZooMoo">
-		<title lang="en">Animal All Stars S2, Ep 4</title>
-	</programme>
-	<programme start="20261128113000 +0000" stop="20261128114500 +0000" channel="ZooMoo">
-		<title lang="en">Animal All Stars S2, Ep 5</title>
-	</programme>
-	<programme start="20261128114500 +0000" stop="20261128120000 +0000" channel="ZooMoo">
-		<title lang="en">Animal All Stars S2, Ep 6</title>
-	</programme>
-	<programme start="20261128120000 +0000" stop="20261128123000 +0000" channel="ZooMoo">
-		<title lang="en">Miss Spider S1, Ep 17</title>
-	</programme>
-	<programme start="20261128123000 +0000" stop="20261128130000 +0000" channel="ZooMoo">
-		<title lang="en">Miss Spider S1, Ep 18</title>
-	</programme>
-	<programme start="20261128130000 +0000" stop="20261128131500 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 15</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128131500 +0000" stop="20261128133000 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 16</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128133000 +0000" stop="20261128134500 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 17</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128134500 +0000" stop="20261128140000 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 18</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128140000 +0000" stop="20261128141500 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 19</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128141500 +0000" stop="20261128143000 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 20</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128143000 +0000" stop="20261128144500 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 21</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128144500 +0000" stop="20261128150000 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 22</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128150000 +0000" stop="20261128151500 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 23</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128151500 +0000" stop="20261128153000 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 24</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128153000 +0000" stop="20261128154500 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 25</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128154500 +0000" stop="20261128160000 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 26</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128160000 +0000" stop="20261128161500 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 27</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128161500 +0000" stop="20261128163000 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 28</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128163000 +0000" stop="20261128164500 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 29</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128164500 +0000" stop="20261128170000 +0000" channel="ZooMoo">
-		<title lang="en">Jelly Jamm S1, Ep 30</title>
-		<desc lang="en">Serial ini mengikuti Bello, Mina, Rita, Goomo, dan Ongo saat mereka berpetualang di planet Jammbo dan belajar tentang kehidupan, persahabatan, dan harmoni.</desc>
-	</programme>
-	<programme start="20261128170000 +0000" stop="20261128173000 +0000" channel="ZooMoo">
-		<title lang="en">Miss Spider S1, Ep 17</title>
-	</programme>
-	<programme start="20261128173000 +0000" stop="20261128180000 +0000" channel="ZooMoo">
-		<title lang="en">Miss Spider S1, Ep 18</title>
-	</programme>
-	<programme start="20261128180000 +0000" stop="20261128181500 +0000" channel="ZooMoo">
-		<title lang="en">Leo: Wildlife Ranger S1, Ep 49</title>
-		<desc lang="en">Junior Wildlife Rangers, Leo dan Katie, bersama dengan anjing peliharaan mereka, Hero, bekerja sama dengan lembaga kesejahteraan hewan setempat untuk menyelamatkan dan melindungi satwa liar di hutan beton milik Singapura.</desc>
-	</programme>
-	<programme start="20261128181500 +0000" stop="20261128183000 +0000" channel="ZooMoo">
-		<title lang="en">Leo: Wildlife Ranger S1, Ep 50</title>
-		<desc lang="en">Junior Wildlife Rangers, Leo dan Katie, bersama dengan anjing peliharaan mereka, Hero, bekerja sama dengan lembaga kesejahteraan hewan setempat untuk menyelamatkan dan melindungi satwa liar di hutan beton milik Singapura.</desc>
-	</programme>
-	<programme start="20261128183000 +0000" stop="20261128184500 +0000" channel="ZooMoo">
-		<title lang="en">Leo: Wildlife Ranger S1, Ep 51</title>
-		<desc lang="en">Junior Wildlife Rangers, Leo dan Katie, bersama dengan anjing peliharaan mereka, Hero, bekerja sama dengan lembaga kesejahteraan hewan setempat untuk menyelamatkan dan melindungi satwa liar di hutan beton milik Singapura.</desc>
-	</programme>
-	<programme start="20261128184500 +0000" stop="20261128190000 +0000" channel="ZooMoo">
-		<title lang="en">Leo: Wildlife Ranger S1, Ep 52</title>
-		<desc lang="en">Junior Wildlife Rangers, Leo dan Katie, bersama dengan anjing peliharaan mereka, Hero, bekerja sama dengan lembaga kesejahteraan hewan setempat untuk menyelamatkan dan melindungi satwa liar di hutan beton milik Singapura.</desc>
-	</programme>
-	<programme start="20261128190000 +0000" stop="20261128191500 +0000" channel="ZooMoo">
-		<title lang="en">Leo: Wildlife Ranger S1, Ep 53</title>
-		<desc lang="en">Junior Wildlife Rangers, Leo dan Katie, bersama dengan anjing peliharaan mereka, Hero, bekerja sama dengan lembaga kesejahteraan hewan setempat untuk menyelamatkan dan melindungi satwa liar di hutan beton milik Singapura.</desc>
-	</programme>
-	<programme start="20261128191500 +0000" stop="20261128193000 +0000" channel="ZooMoo">
-		<title lang="en">Leo: Wildlife Ranger S1, Ep 54</title>
-		<desc lang="en">Junior Wildlife Rangers, Leo dan Katie, bersama dengan anjing peliharaan mereka, Hero, bekerja sama dengan lembaga kesejahteraan hewan setempat untuk menyelamatkan dan melindungi satwa liar di hutan beton milik Singapura.</desc>
-	</programme>
-	<programme start="20261128193000 +0000" stop="20261128194500 +0000" channel="ZooMoo">
-		<title lang="en">Leo: Wildlife Ranger S1, Ep 55</title>
-		<desc lang="en">Junior Wildlife Rangers, Leo dan Katie, bersama dengan anjing peliharaan mereka, Hero, bekerja sama dengan lembaga kesejahteraan hewan setempat untuk menyelamatkan dan melindungi satwa liar di hutan beton milik Singapura.</desc>
-	</programme>
-	<programme start="20261128194500 +0000" stop="20261128200000 +0000" channel="ZooMoo">
-		<title lang="en">Leo: Wildlife Ranger S1, Ep 56</title>
-		<desc lang="en">Junior Wildlife Rangers, Leo dan Katie, bersama dengan anjing peliharaan mereka, Hero, bekerja sama dengan lembaga kesejahteraan hewan setempat untuk menyelamatkan dan melindungi satwa liar di hutan beton milik Singapura.</desc>
-	</programme>
-	<programme start="20261128200000 +0000" stop="20261128203000 +0000" channel="ZooMoo">
-		<title lang="en">Splash And Bubbles S1, Ep 21</title>
-	</programme>
-	<programme start="20261128203000 +0000" stop="20261128210000 +0000" channel="ZooMoo">
-		<title lang="en">Splash And Bubbles S1, Ep 22</title>
-	</programme>
-	<programme start="20261128210000 +0000" stop="20261128213000 +0000" channel="ZooMoo">
-		<title lang="en">Splash And Bubbles S1, Ep 23</title>
-	</programme>
-	<programme start="20261128213000 +0000" stop="20261128220000 +0000" channel="ZooMoo">
-		<title lang="en">Splash And Bubbles S1, Ep 24</title>
-	</programme>
 	<programme start="20261128220000 +0000" stop="20261128221500 +0000" channel="ZooMoo">
 		<title lang="en">ZooMoo's Got Brains S1, Ep 12</title>
 	</programme>
@@ -5680,18 +5282,6 @@
 	<programme start="20261128000000 +0000" stop="20261128003000 +0000" channel="Animax">
 		<title lang="en">Witch Watch, Ep 20</title>
 	</programme>
-	<programme start="20261128003000 +0000" stop="20261128010000 +0000" channel="Animax">
-		<title lang="en">Oshi No Ko, Ep 6</title>
-	</programme>
-	<programme start="20261128010000 +0000" stop="20261128013000 +0000" channel="Animax">
-		<title lang="en">Oshi No Ko, Ep 7</title>
-	</programme>
-	<programme start="20261128013000 +0000" stop="20261128020000 +0000" channel="Animax">
-		<title lang="en">Oshi No Ko, Ep 8</title>
-	</programme>
-	<programme start="20261128020000 +0000" stop="20261128023000 +0000" channel="Animax">
-		<title lang="en">Oshi No Ko, Ep 9</title>
-	</programme>
 	<programme start="20261128023000 +0000" stop="20261128030000 +0000" channel="Animax">
 		<title lang="en">Fruits Basket S1, Ep 25</title>
 	</programme>
@@ -5716,15 +5306,6 @@
 	<programme start="20261128060000 +0000" stop="20261128063000 +0000" channel="Animax">
 		<title lang="en">Why Raeliana Ended Up..., Ep 7</title>
 	</programme>
-	<programme start="20261128063000 +0000" stop="20261128070000 +0000" channel="Animax">
-		<title lang="en">Witch Watch, Ep 16</title>
-	</programme>
-	<programme start="20261128070000 +0000" stop="20261128073000 +0000" channel="Animax">
-		<title lang="en">Witch Watch, Ep 17</title>
-	</programme>
-	<programme start="20261128073000 +0000" stop="20261128080000 +0000" channel="Animax">
-		<title lang="en">Witch Watch, Ep 18</title>
-	</programme>
 	<programme start="20261128080000 +0000" stop="20261128083000 +0000" channel="Animax">
 		<title lang="en">Witch Watch, Ep 19</title>
 	</programme>
@@ -5739,18 +5320,6 @@
 	</programme>
 	<programme start="20261128100000 +0000" stop="20261128103000 +0000" channel="Animax">
 		<title lang="en">Teasing Master... S3, Ep 6</title>
-	</programme>
-	<programme start="20261128103000 +0000" stop="20261128110000 +0000" channel="Animax">
-		<title lang="en">Oshi No Ko, Ep 6</title>
-	</programme>
-	<programme start="20261128110000 +0000" stop="20261128113000 +0000" channel="Animax">
-		<title lang="en">Oshi No Ko, Ep 7</title>
-	</programme>
-	<programme start="20261128113000 +0000" stop="20261128120000 +0000" channel="Animax">
-		<title lang="en">Oshi No Ko, Ep 8</title>
-	</programme>
-	<programme start="20261128120000 +0000" stop="20261128123000 +0000" channel="Animax">
-		<title lang="en">Oshi No Ko, Ep 9</title>
 	</programme>
 	<programme start="20261128123000 +0000" stop="20261128130000 +0000" channel="Animax">
 		<title lang="en">Fruits Basket S1, Ep 25</title>
@@ -5776,32 +5345,11 @@
 	<programme start="20261128160000 +0000" stop="20261128163000 +0000" channel="Animax">
 		<title lang="en">Why Raeliana Ended Up..., Ep 7</title>
 	</programme>
-	<programme start="20261128163000 +0000" stop="20261128170000 +0000" channel="Animax">
-		<title lang="en">Witch Watch, Ep 16</title>
-	</programme>
-	<programme start="20261128170000 +0000" stop="20261128173000 +0000" channel="Animax">
-		<title lang="en">Witch Watch, Ep 17</title>
-	</programme>
-	<programme start="20261128173000 +0000" stop="20261128180000 +0000" channel="Animax">
-		<title lang="en">Witch Watch, Ep 18</title>
-	</programme>
 	<programme start="20261128180000 +0000" stop="20261128183000 +0000" channel="Animax">
 		<title lang="en">Witch Watch, Ep 19</title>
 	</programme>
 	<programme start="20261128183000 +0000" stop="20261128190000 +0000" channel="Animax">
 		<title lang="en">Witch Watch, Ep 20</title>
-	</programme>
-	<programme start="20261128190000 +0000" stop="20261128193000 +0000" channel="Animax">
-		<title lang="en">Oshi No Ko, Ep 6</title>
-	</programme>
-	<programme start="20261128193000 +0000" stop="20261128200000 +0000" channel="Animax">
-		<title lang="en">Oshi No Ko, Ep 7</title>
-	</programme>
-	<programme start="20261128200000 +0000" stop="20261128203000 +0000" channel="Animax">
-		<title lang="en">Oshi No Ko, Ep 8</title>
-	</programme>
-	<programme start="20261128203000 +0000" stop="20261128210000 +0000" channel="Animax">
-		<title lang="en">Oshi No Ko, Ep 9</title>
 	</programme>
 	<programme start="20261128210000 +0000" stop="20261128213000 +0000" channel="Animax">
 		<title lang="en">Why Raeliana Ended Up..., Ep 6</title>
@@ -6112,14 +5660,6 @@
 	<programme start="20261128021000 +0000" stop="20261128023500 +0000" channel="DreamWorks">
 		<title lang="en">Boss Baby: Back In Business</title>
 		<desc lang="en">Dengan sedikit bantuan dari kakak sekaligus komplotannya, Tim, Boss Baby mencoba menyeimbangkan kehidupan keluarga dengan pekerjaannya di kantor pusat Baby Corp.</desc>
-	</programme>
-	<programme start="20261128023500 +0000" stop="20261128030000 +0000" channel="DreamWorks">
-		<title lang="en">Dragons: Race To The Edge (DreamWorks)</title>
-		<desc lang="en">Buka rahasia Mata Naga dan bertatap muka dengan lebih banyak naga daripada yang pernah dibayangkan siapa pun saat Hiccup, Toothless, dan Penunggang Naga melambung ke ujung petualangan.</desc>
-	</programme>
-	<programme start="20261128030000 +0000" stop="20261128032500 +0000" channel="DreamWorks">
-		<title lang="en">Dawn Of The Croods (DreamWorks)</title>
-		<desc lang="en">Eep, Grug, Thunk, Ugga, Sandy dan Gran kembali. Ikuti mereka saat mereka bertemu teman baru, berlari lebih cepat dari makhluk baru, dan menghadapi hal "pertama" yang belum pernah dilihat dunia - seperti sekolah, pesta tidur, cegukan, dan pemilu.</desc>
 	</programme>
 	<programme start="20261128032500 +0000" stop="20261128035000 +0000" channel="DreamWorks">
 		<title lang="en">Trolls: The Beat Goes On!</title>
@@ -6933,14 +6473,6 @@
 	<programme start="20261130153000 +0000" stop="20261130190000 +0000" channel="Entertainment">
 		<title lang="en">MNCTV Roadshow Indonesia...</title>
 	</programme>
-	<programme start="20261127234000 +0000" stop="20261128004000 +0000" channel="TVN">
-		<title lang="en">Walking Through Village, Ep 5</title>
-		<desc lang="en">Aktor Gu Bon-seung akan menunjukkan kehangatan dan kesederhanaan tinggal di desa pinggir sungai, serta bagaimana sejarah baru dibuat dan menjadi kenangan bagi seseorang.</desc>
-	</programme>
-	<programme start="20261128004000 +0000" stop="20261128010000 +0000" channel="TVN">
-		<title lang="en">You Can Cook, Sam Kim, Ep 6</title>
-		<desc lang="en">Chef terkenal Sam Kim akan mengajarkan cara memasak semua jenis masakan lezat, mulai dari pasta Italia, hidangan Spanyol, hingga hidangan pencuci mulut! Ikuti resepnya dan selamat memasak!</desc>
-	</programme>
 	<programme start="20261128010000 +0000" stop="20261128020000 +0000" channel="TVN">
 		<title lang="en">The Ordinary Jackpot, Ep 1</title>
 		<desc lang="en">Kong Eun Tae, seorang karyawan bagian penjualan biasa, berhasil memenangkan hadiah utama lotre yang selama ini diimpikannya. Setelah dipotong pajak, ia menerima uang sebesar 1,3 miliar won. Jumlah yang sangat besar, tetapi apakah uang tersebut cukup untuk mengubah hidupnya?</desc>
@@ -6964,10 +6496,6 @@
 		<title lang="en">GBRB: Joy Pops Laugh..., Ep 7</title>
 		<desc lang="en">Sebuah spin-off dari “GBRB Spinoff: Cafeteria Operation,” di mana karyawan KKPP Food berhasil menyelesaikan misi mereka dan mendapatkan kesempatan untuk pergi ke luar negeri dalam rangka perjalanan wawasan untuk membantu perusahaan berkembang.</desc>
 	</programme>
-	<programme start="20261128100000 +0000" stop="20261128102000 +0000" channel="TVN">
-		<title lang="en">You Can Cook, Sam Kim, Ep 6</title>
-		<desc lang="en">Chef terkenal Sam Kim akan mengajarkan cara memasak semua jenis masakan lezat, mulai dari pasta Italia, hidangan Spanyol, hingga hidangan pencuci mulut! Ikuti resepnya dan selamat memasak!</desc>
-	</programme>
 	<programme start="20261128102000 +0000" stop="20261128104000 +0000" channel="TVN">
 		<title lang="en">You Can Cook, Sam Kim, Ep 7</title>
 		<desc lang="en">Chef terkenal Sam Kim akan mengajarkan cara memasak semua jenis masakan lezat, mulai dari pasta Italia, hidangan Spanyol, hingga hidangan pencuci mulut! Ikuti resepnya dan selamat memasak!</desc>
@@ -6980,20 +6508,8 @@
 		<title lang="en">Practical Guide To Love, Ep 4</title>
 		<desc lang="en">Mengisahkan seorang wanita yang memutuskan untuk jatuh cinta dan bertemu dua pria dengan pesona berbeda dalam sebuah kencan buta, hingga akhirnya menemukan makna cinta yang sesungguhnya. Lee Ui Yeong adalah perwakilan dari tim pembelian hotel.</desc>
 	</programme>
-	<programme start="20261128131500 +0000" stop="20261128151500 +0000" channel="TVN">
-		<title lang="en">Undercover Chef: Friends, Ep 4 (tvN)</title>
-		<desc lang="en">Undercover Chef: Friends menghadirkan para koki dari Italia dan China yang mengunjungi Korea Selatan untuk bertemu kembali dengan rekan mereka. Bersama-sama, mereka menjelajahi dapur Korea, mengenal hidangan lokal, dan mempererat persahabatan melalui kuliner.</desc>
-	</programme>
-	<programme start="20261128151500 +0000" stop="20261128165000 +0000" channel="TVN">
-		<title lang="en">Painfully Delicious!, Ep 3</title>
-		<desc lang="en">Tiga koki, bersama manajer dan asisten mereka, melakukan perjalanan ke Hong Kong untuk mencari inspirasi. Di persimpangan budaya ini, mereka bertemu orang-orang luar biasa, menemukan kisah-kisah baru, dan menciptakan resep-resep segar untuk kehidupan.</desc>
-	</programme>
 	<programme start="20261128165000 +0000" stop="20261128190000 +0000" channel="TVN">
 		<title lang="en">Europe Outside: Italy, Ep 6</title>
-	</programme>
-	<programme start="20261128190000 +0000" stop="20261128192000 +0000" channel="TVN">
-		<title lang="en">You Can Cook, Sam Kim, Ep 6</title>
-		<desc lang="en">Chef terkenal Sam Kim akan mengajarkan cara memasak semua jenis masakan lezat, mulai dari pasta Italia, hidangan Spanyol, hingga hidangan pencuci mulut! Ikuti resepnya dan selamat memasak!</desc>
 	</programme>
 	<programme start="20261128192000 +0000" stop="20261128204000 +0000" channel="TVN">
 		<title lang="en">Sixth Sense: B-Side, Ep 8</title>
@@ -7002,10 +6518,6 @@
 	<programme start="20261128204000 +0000" stop="20261128220000 +0000" channel="TVN">
 		<title lang="en">Sixth Sense: B-Side, Ep 9</title>
 		<desc lang="en">Setiap perjalanan menjelajahi destinasi yang sedang tren di media sosial menyimpan satu tempat palsu yang dibuat oleh tim produksi! Bergabunglah dengan para “Sixth Sensers” di musim terbaru dan tantang kemampuanmu untuk membedakan tempat yang palsu dari yang nyata.</desc>
-	</programme>
-	<programme start="20261128220000 +0000" stop="20261128222000 +0000" channel="TVN">
-		<title lang="en">You Can Cook, Sam Kim, Ep 6</title>
-		<desc lang="en">Chef terkenal Sam Kim akan mengajarkan cara memasak semua jenis masakan lezat, mulai dari pasta Italia, hidangan Spanyol, hingga hidangan pencuci mulut! Ikuti resepnya dan selamat memasak!</desc>
 	</programme>
 	<programme start="20261128222000 +0000" stop="20261129003000 +0000" channel="TVN">
 		<title lang="en">Europe Outside: Italy, Ep 6</title>
@@ -7142,10 +6654,6 @@
 		<title lang="en">Painfully Delicious!, Ep 4</title>
 		<desc lang="en">Tiga koki, bersama manajer dan asisten mereka, melakukan perjalanan ke Hong Kong untuk mencari inspirasi. Di persimpangan budaya ini, mereka bertemu orang-orang luar biasa, menemukan kisah-kisah baru, dan menciptakan resep-resep segar untuk kehidupan.</desc>
 	</programme>
-	<programme start="20261127224000 +0000" stop="20261128004500 +0000" channel="Kix">
-		<title lang="en">Iron Squad W, Ep 11</title>
-		<desc lang="en">Kali ini, bukan tentara pria, tetapi tentara wanita! Sebuah program bertahan hidup militer di mana para prajurit cadangan wanita terbaik membentuk sebuah tim dan bertarung demi kehormatan unit mereka.</desc>
-	</programme>
 	<programme start="20261128004500 +0000" stop="20261128021000 +0000" channel="Kix">
 		<title lang="en">Detective Dee: The Ghosts In...</title>
 		<desc lang="en">Terinspirasi oleh tokoh legendaris Di Renjie, kisah yang berlatar masa pemerintahan Kaisar Wu ini mengungkap "misteri zombie" di Kota Changle, membongkar rahasia mengejutkan yang melibatkan konspirasi politik.</desc>
@@ -7154,17 +6662,9 @@
 		<title lang="en">Robot Apocalypse</title>
 		<desc lang="en">Ketika peretas ahli Tara mencoba menghentikan kecerdasan buatan kuat yang memiliki kesadaran sendiri saat mengambil alih militer dunia, A.I. tersebut menandainya sebagai teroris yang harus dimusnahkan.</desc>
 	</programme>
-	<programme start="20261128034500 +0000" stop="20261128050000 +0000" channel="Kix">
-		<title lang="en">Wu Song Vs Ximen Qing</title>
-		<desc lang="en">Wu Song mengetahui perselingkuhan kakak iparnya dengan seorang pria kaya bernama Ximen Qing. Qing kemudian menjebak Song hingga ia diasingkan selama setahun, sementara itu sang kakak yang malang dibunuh dan dikremasi. Saat Song akhirnya kembali ke rumah, ia membawa kasus tersebut ke pengadilan, namun hakim mengabaikannya dan menutup perkara itu secara tiba-tiba. Akankah Song akhirnya berhasil membalaskan kematian kakaknya?</desc>
-	</programme>
 	<programme start="20261128050000 +0000" stop="20261128064000 +0000" channel="Kix">
 		<title lang="en">Detective Dee's Seven Deadly...</title>
 		<desc lang="en">Detektif Dee terpaksa membela diri dari tuduhan Permaisuri Wu saat menyelidiki serangkaian kejahatan.</desc>
-	</programme>
-	<programme start="20261128064000 +0000" stop="20261128084500 +0000" channel="Kix">
-		<title lang="en">Iron Squad W, Ep 11</title>
-		<desc lang="en">Kali ini, bukan tentara pria, tetapi tentara wanita! Sebuah program bertahan hidup militer di mana para prajurit cadangan wanita terbaik membentuk sebuah tim dan bertarung demi kehormatan unit mereka.</desc>
 	</programme>
 	<programme start="20261128084500 +0000" stop="20261128101000 +0000" channel="Kix">
 		<title lang="en">Detective Dee: The Ghosts In...</title>
@@ -7173,14 +6673,6 @@
 	<programme start="20261128101000 +0000" stop="20261128114500 +0000" channel="Kix">
 		<title lang="en">Robot Apocalypse</title>
 		<desc lang="en">Ketika peretas ahli Tara mencoba menghentikan kecerdasan buatan kuat yang memiliki kesadaran sendiri saat mengambil alih militer dunia, A.I. tersebut menandainya sebagai teroris yang harus dimusnahkan.</desc>
-	</programme>
-	<programme start="20261128114500 +0000" stop="20261128130000 +0000" channel="Kix">
-		<title lang="en">Wu Song Vs Ximen Qing (KIX)</title>
-		<desc lang="en">Wu Song mengetahui perselingkuhan kakak iparnya dengan seorang pria kaya bernama Ximen Qing. Qing kemudian menjebak Song hingga ia diasingkan selama setahun, sementara itu sang kakak yang malang dibunuh dan dikremasi. Saat Song akhirnya kembali ke rumah, ia membawa kasus tersebut ke pengadilan, namun hakim mengabaikannya dan menutup perkara itu secara tiba-tiba. Akankah Song akhirnya berhasil membalaskan kematian kakaknya?</desc>
-	</programme>
-	<programme start="20261128130000 +0000" stop="20261128143000 +0000" channel="Kix">
-		<title lang="en">Fong Sai-Yuk: Return Of Heroes (KIX)</title>
-		<desc lang="en">Film ini mengisahkan tentang Fang Shi Yu yang mengesampingkan dendam pribadi demi kesejahteraan orang-orang di dunia agar dapat hidup dan bekerja dalam damai dan penuh kepuasan.</desc>
 	</programme>
 	<programme start="20261128143000 +0000" stop="20261128163500 +0000" channel="Kix">
 		<title lang="en">Iron Squad W, Ep 12</title>
@@ -7914,19 +7406,6 @@
 	<programme start="20261130164000 +0000" stop="20261130171000 +0000" channel="NHKWorldPremium">
 		<title lang="en">Japanese Narrative Art</title>
 	</programme>
-	<programme start="20261128000000 +0000" stop="20261128010000 +0000" channel="Hits">
-		<title lang="en">Law &amp; Order: SVU S12, Ep 21</title>
-	</programme>
-	<programme start="20261128010000 +0000" stop="20261128020000 +0000" channel="Hits">
-		<title lang="en">Beverly Hills 90210 S1, Ep 13</title>
-		<desc lang="en">Serial ini mengikuti kehidupan sekelompok teman yang tinggal di daerah Beverly Hills yang kaya dan penuh privasi di Los Angeles, California, saat mereka bertransisi dari sekolah menengah atas ke perguruan tinggi dan kemudian ke dunia dewasa.</desc>
-	</programme>
-	<programme start="20261128020000 +0000" stop="20261128030000 +0000" channel="Hits">
-		<title lang="en">T. J. Hooker S2, Ep 4</title>
-	</programme>
-	<programme start="20261128030000 +0000" stop="20261128040000 +0000" channel="Hits">
-		<title lang="en">T. J. Hooker S2, Ep 5</title>
-	</programme>
 	<programme start="20261128040000 +0000" stop="20261128043000 +0000" channel="Hits">
 		<title lang="en">Bewitched S6, Ep 1</title>
 		<desc lang="en">Samantha dan Darrin terus hadapi tantangan lucu dalam kehidupan rumah tangga antara manusia dan penyihir, dengan kehadiran Tabitha kecil yang mulai menunjukkan kekuatan sihirnya sendiri.</desc>
@@ -7947,18 +7426,8 @@
 		<title lang="en">Bewitched S6, Ep 5</title>
 		<desc lang="en">Samantha dan Darrin terus hadapi tantangan lucu dalam kehidupan rumah tangga antara manusia dan penyihir, dengan kehadiran Tabitha kecil yang mulai menunjukkan kekuatan sihirnya sendiri.</desc>
 	</programme>
-	<programme start="20261128063000 +0000" stop="20261128073000 +0000" channel="Hits">
-		<title lang="en">Law &amp; Order: SVU S12, Ep 20</title>
-	</programme>
-	<programme start="20261128073000 +0000" stop="20261128083000 +0000" channel="Hits">
-		<title lang="en">Law &amp; Order: SVU S12, Ep 21</title>
-	</programme>
 	<programme start="20261128083000 +0000" stop="20261128093000 +0000" channel="Hits">
 		<title lang="en">Law &amp; Order: SVU S12, Ep 22</title>
-	</programme>
-	<programme start="20261128093000 +0000" stop="20261128103000 +0000" channel="Hits">
-		<title lang="en">Beverly Hills 90210 S1, Ep 13</title>
-		<desc lang="en">Serial ini mengikuti kehidupan sekelompok teman yang tinggal di daerah Beverly Hills yang kaya dan penuh privasi di Los Angeles, California, saat mereka bertransisi dari sekolah menengah atas ke perguruan tinggi dan kemudian ke dunia dewasa.</desc>
 	</programme>
 	<programme start="20261128103000 +0000" stop="20261128113000 +0000" channel="Hits">
 		<title lang="en">Beverly Hills 90210 S1, Ep 14</title>
@@ -7967,12 +7436,6 @@
 	<programme start="20261128113000 +0000" stop="20261128123000 +0000" channel="Hits">
 		<title lang="en">Beverly Hills 90210 S1, Ep 15</title>
 		<desc lang="en">Serial ini mengikuti kehidupan sekelompok teman yang tinggal di daerah Beverly Hills yang kaya dan penuh privasi di Los Angeles, California, saat mereka bertransisi dari sekolah menengah atas ke perguruan tinggi dan kemudian ke dunia dewasa.</desc>
-	</programme>
-	<programme start="20261128123000 +0000" stop="20261128133000 +0000" channel="Hits">
-		<title lang="en">Murder, She Wrote S10, Ep 15</title>
-	</programme>
-	<programme start="20261128133000 +0000" stop="20261128143000 +0000" channel="Hits">
-		<title lang="en">Murder, She Wrote S10, Ep 16</title>
 	</programme>
 	<programme start="20261128143000 +0000" stop="20261128150000 +0000" channel="Hits">
 		<title lang="en">I Dream Of Jeannie S5, Ep 16</title>
@@ -7993,24 +7456,6 @@
 	<programme start="20261128163000 +0000" stop="20261128170000 +0000" channel="Hits">
 		<title lang="en">I Dream Of Jeannie S5, Ep 20</title>
 		<desc lang="en">Jeannie dan Tony menikah, namun kehidupan rumah tangga mereka tak lepas dari kekacauan magis. Jeannie terus menciptakan keajaiban yang kocak, membuat Tony repot menjaga rahasia mereka.</desc>
-	</programme>
-	<programme start="20261128170000 +0000" stop="20261128173000 +0000" channel="Hits">
-		<title lang="en">Married With Children S5, Ep 7</title>
-	</programme>
-	<programme start="20261128173000 +0000" stop="20261128180000 +0000" channel="Hits">
-		<title lang="en">Married With Children S5, Ep 8</title>
-	</programme>
-	<programme start="20261128180000 +0000" stop="20261128190000 +0000" channel="Hits">
-		<title lang="en">Xena: Warrior... S2, Ep 1</title>
-	</programme>
-	<programme start="20261128190000 +0000" stop="20261128200000 +0000" channel="Hits">
-		<title lang="en">Xena: Warrior... S2, Ep 2</title>
-	</programme>
-	<programme start="20261128200000 +0000" stop="20261128210000 +0000" channel="Hits">
-		<title lang="en">Xena: Warrior... S2, Ep 3</title>
-	</programme>
-	<programme start="20261128210000 +0000" stop="20261128220000 +0000" channel="Hits">
-		<title lang="en">Xena: Warrior... S2, Ep 4</title>
 	</programme>
 	<programme start="20261128220000 +0000" stop="20261128230000 +0000" channel="Hits">
 		<title lang="en">Murder, She Wrote S10, Ep 17</title>
@@ -8197,93 +7642,13 @@
 		<title lang="en">I Dream Of Jeannie S5, Ep 21</title>
 		<desc lang="en">Jeannie dan Tony menikah, namun kehidupan rumah tangga mereka tak lepas dari kekacauan magis. Jeannie terus menciptakan keajaiban yang kocak, membuat Tony repot menjaga rahasia mereka.</desc>
 	</programme>
-	<programme start="20261127233000 +0000" stop="20261128001500 +0000" channel="AXN">
-		<title lang="en">FBI: Most Wanted S6, Ep 18</title>
-		<desc lang="en">Satuan Tugas Buronan menyelidiki serangkaian pembunuhan mengerikan setelah seorang detektif dibunuh secara brutal.</desc>
-	</programme>
-	<programme start="20261128001500 +0000" stop="20261128010500 +0000" channel="AXN">
-		<title lang="en">FBI: Most Wanted S6, Ep 19</title>
-		<desc lang="en">Satuan Tugas Buronan menyelidiki serangkaian pembunuhan mengerikan setelah seorang detektif dibunuh secara brutal.</desc>
-	</programme>
-	<programme start="20261128010500 +0000" stop="20261128030000 +0000" channel="AXN">
-		<title lang="en">M3gan</title>
-		<desc lang="en">Ketika Gemma, seorang insinyur robotika, menjadi wali bagi keponakannya yang yatim piatu, Cady, ia berpikir penemuan barunya, sebuah AI robotik, akan menjadi teman yang baik. Namun, M3GAN mulai berperilaku dengan cara yang tak terduga dan mengejutkan.</desc>
-	</programme>
-	<programme start="20261128030000 +0000" stop="20261128035500 +0000" channel="AXN">
-		<title lang="en">Hudson &amp; Rex S6, Ep 6</title>
-		<desc lang="en">Charlie dan Rex menyelidiki pembunuhan seorang pria kaya yang hanya meninggalkan tiga anjingnya kepada teman-temannya yang terasing dan penuh rahasia yang mengharapkan kekayaannya.</desc>
-	</programme>
-	<programme start="20261128035500 +0000" stop="20261128045000 +0000" channel="AXN">
-		<title lang="en">Hudson &amp; Rex S6, Ep 7</title>
-		<desc lang="en">Seorang instruktur di Sekolah Balet bergengsi meninggal secara misterius dan Charlie serta Rex mengetahui bahwa dia memiliki hubungan dengan mata-mata Rusia.</desc>
-	</programme>
-	<programme start="20261128045000 +0000" stop="20261128054500 +0000" channel="AXN">
-		<title lang="en">Hudson &amp; Rex S6, Ep 8</title>
-		<desc lang="en">Ketika seorang petugas polisi terbunuh di distrik kehidupan malam, kasusnya menyempit pada sekelompok petugas Angkatan Laut yang berkunjung dari sebuah kapal yang dipimpin oleh ayah Charlie, Komandan Edward Hudson.</desc>
-	</programme>
-	<programme start="20261128054500 +0000" stop="20261128064000 +0000" channel="AXN">
-		<title lang="en">Private Eyes S1, Ep 2</title>
-		<desc lang="en">Mantan pemain hoki profesional Matt Shade bekerja sama dengan detektif swasta Angie Everett untuk memecahkan kejahatan di sekitar Toronto.</desc>
-	</programme>
-	<programme start="20261128064000 +0000" stop="20261128073500 +0000" channel="AXN">
-		<title lang="en">Private Eyes S1, Ep 3</title>
-		<desc lang="en">Mantan pemain hoki profesional Matt Shade bekerja sama dengan detektif swasta Angie Everett untuk memecahkan kejahatan di sekitar Toronto.</desc>
-	</programme>
-	<programme start="20261128073500 +0000" stop="20261128083000 +0000" channel="AXN">
-		<title lang="en">Private Eyes S1, Ep 4</title>
-		<desc lang="en">Mantan pemain hoki profesional Matt Shade bekerja sama dengan detektif swasta Angie Everett untuk memecahkan kejahatan di sekitar Toronto.</desc>
-	</programme>
-	<programme start="20261128083000 +0000" stop="20261128092500 +0000" channel="AXN">
-		<title lang="en">Elsbeth S3, Ep 4</title>
-		<desc lang="en">Pemenang Emmy Award, Carrie Preston, kembali sebagai Elsbeth Tascioni, seorang pengacara brilian namun tidak konvensional yang bekerja sama dengan NYPD untuk memecahkan kasus pembunuhan kelas kakap menggunakan intuisi tajamnya. Musim 3 menghadirkan kasus-kasus baru, wajah-wajah baru, dan tantangan tak terduga bagi Elsbeth dan Kapten CW Wagner.</desc>
-	</programme>
-	<programme start="20261128092500 +0000" stop="20261128101500 +0000" channel="AXN">
-		<title lang="en">Elsbeth S3, Ep 5</title>
-		<desc lang="en">Pemenang Emmy Award, Carrie Preston, kembali sebagai Elsbeth Tascioni, seorang pengacara brilian namun tidak konvensional yang bekerja sama dengan NYPD untuk memecahkan kasus pembunuhan kelas kakap menggunakan intuisi tajamnya. Musim 3 menghadirkan kasus-kasus baru, wajah-wajah baru, dan tantangan tak terduga bagi Elsbeth dan Kapten CW Wagner.</desc>
-	</programme>
 	<programme start="20261128101500 +0000" stop="20261128111000 +0000" channel="AXN">
 		<title lang="en">Elsbeth S3, Ep 6</title>
 		<desc lang="en">Pemenang Emmy Award, Carrie Preston, kembali sebagai Elsbeth Tascioni, seorang pengacara brilian namun tidak konvensional yang bekerja sama dengan NYPD untuk memecahkan kasus pembunuhan kelas kakap menggunakan intuisi tajamnya. Musim 3 menghadirkan kasus-kasus baru, wajah-wajah baru, dan tantangan tak terduga bagi Elsbeth dan Kapten CW Wagner.</desc>
 	</programme>
-	<programme start="20261128111000 +0000" stop="20261128120500 +0000" channel="AXN">
-		<title lang="en">NCIS: Origins S2, Ep 1</title>
-		<desc lang="en">Cerita yang mengikuti Leroy Jethro Gibbs muda saat memulai karirnya sebagai bagian dari Layanan Investigasi Angkatan Laut yang beroperasi di Camp Pendleton.</desc>
-	</programme>
-	<programme start="20261128120500 +0000" stop="20261128125500 +0000" channel="AXN">
-		<title lang="en">NCIS: Origins S2, Ep 2</title>
-		<desc lang="en">Cerita yang mengikuti Leroy Jethro Gibbs muda saat memulai karirnya sebagai bagian dari Layanan Investigasi Angkatan Laut yang beroperasi di Camp Pendleton.</desc>
-	</programme>
 	<programme start="20261128125500 +0000" stop="20261128134500 +0000" channel="AXN">
 		<title lang="en">NCIS: Origins S2, Ep 3</title>
 		<desc lang="en">Cerita yang mengikuti Leroy Jethro Gibbs muda saat memulai karirnya sebagai bagian dari Layanan Investigasi Angkatan Laut yang beroperasi di Camp Pendleton.</desc>
-	</programme>
-	<programme start="20261128134500 +0000" stop="20261128144000 +0000" channel="AXN">
-		<title lang="en">Private Eyes S1, Ep 2</title>
-		<desc lang="en">Mantan pemain hoki profesional Matt Shade bekerja sama dengan detektif swasta Angie Everett untuk memecahkan kejahatan di sekitar Toronto.</desc>
-	</programme>
-	<programme start="20261128144000 +0000" stop="20261128153500 +0000" channel="AXN">
-		<title lang="en">Private Eyes S1, Ep 3</title>
-		<desc lang="en">Mantan pemain hoki profesional Matt Shade bekerja sama dengan detektif swasta Angie Everett untuk memecahkan kejahatan di sekitar Toronto.</desc>
-	</programme>
-	<programme start="20261128153500 +0000" stop="20261128163000 +0000" channel="AXN">
-		<title lang="en">Private Eyes S1, Ep 4</title>
-		<desc lang="en">Mantan pemain hoki profesional Matt Shade bekerja sama dengan detektif swasta Angie Everett untuk memecahkan kejahatan di sekitar Toronto.</desc>
-	</programme>
-	<programme start="20261128163000 +0000" stop="20261128182500 +0000" channel="AXN">
-		<title lang="en">M3gan</title>
-		<desc lang="en">Ketika Gemma, seorang insinyur robotika, menjadi wali bagi keponakannya yang yatim piatu, Cady, ia berpikir penemuan barunya, sebuah AI robotik, akan menjadi teman yang baik. Namun, M3GAN mulai berperilaku dengan cara yang tak terduga dan mengejutkan.</desc>
-	</programme>
-	<programme start="20261128182500 +0000" stop="20261128192000 +0000" channel="AXN">
-		<title lang="en">Coroner S3, Ep 3</title>
-		<desc lang="en">Cerita tentang seorang petugas koroner yang baru ditunjuk menyelidiki serangkaian kematian misterius di Toronto.</desc>
-	</programme>
-	<programme start="20261128192000 +0000" stop="20261128201000 +0000" channel="AXN">
-		<title lang="en">FBI: Most Wanted S6, Ep 18</title>
-		<desc lang="en">Satuan Tugas Buronan menyelidiki serangkaian pembunuhan mengerikan setelah seorang detektif dibunuh secara brutal.</desc>
-	</programme>
-	<programme start="20261128201000 +0000" stop="20261128210500 +0000" channel="AXN">
-		<title lang="en">FBI: Most Wanted S6, Ep 19</title>
-		<desc lang="en">Satuan Tugas Buronan menyelidiki serangkaian pembunuhan mengerikan setelah seorang detektif dibunuh secara brutal.</desc>
 	</programme>
 	<programme start="20261128210500 +0000" stop="20261128220000 +0000" channel="AXN">
 		<title lang="en">FBI: Most Wanted S6, Ep 20</title>
@@ -8487,65 +7852,9 @@
 	<programme start="20261130163000 +0000" stop="20261130172500 +0000" channel="AXN">
 		<title lang="en">FBI: International S4, Ep 1</title>
 	</programme>
-	<programme start="20261127234500 +0000" stop="20261128004500 +0000" channel="Lifetime">
-		<title lang="en">Earth Sweepers, Ep 2</title>
-		<desc lang="en">Ketika mereka menemukan robot humanoid bernama Dorothy yang diketahui sebagai senjata pemusnah massal, mereka terlibat dalam transaksi bisnis yang berisiko.</desc>
-	</programme>
-	<programme start="20261128004500 +0000" stop="20261128011500 +0000" channel="Lifetime">
-		<title lang="en">Meals In Minutes S4, Ep 11</title>
-		<desc lang="en">Dalam pandangan baru tentang makanan cepat, mudah, dan lezat yang membuatnya menjadi bintang, Rachael Ray menyambut pemirsa ke dapur rumah pribadinya dan memandu mereka melalui Makanan lengkap dalam Hitungan Menit mulai dari makanan sederhana yang menenangkan hingga makanan yang lebih canggih.</desc>
-	</programme>
-	<programme start="20261128011500 +0000" stop="20261128014500 +0000" channel="Lifetime">
-		<title lang="en">Meals In Minutes S4, Ep 12</title>
-		<desc lang="en">Dalam pandangan baru tentang makanan cepat, mudah, dan lezat yang membuatnya menjadi bintang, Rachael Ray menyambut pemirsa ke dapur rumah pribadinya dan memandu mereka melalui Makanan lengkap dalam Hitungan Menit mulai dari makanan sederhana yang menenangkan hingga makanan yang lebih canggih.</desc>
-	</programme>
 	<programme start="20261128014500 +0000" stop="20261128021500 +0000" channel="Lifetime">
 		<title lang="en">Meals In Minutes S4, Ep 13</title>
 		<desc lang="en">Dalam pandangan baru tentang makanan cepat, mudah, dan lezat yang membuatnya menjadi bintang, Rachael Ray menyambut pemirsa ke dapur rumah pribadinya dan memandu mereka melalui Makanan lengkap dalam Hitungan Menit mulai dari makanan sederhana yang menenangkan hingga makanan yang lebih canggih.</desc>
-	</programme>
-	<programme start="20261128021500 +0000" stop="20261128031500 +0000" channel="Lifetime">
-		<title lang="en">Dr. Pimple: Breaking S1, Ep 11</title>
-		<desc lang="en">berjanji akan mengupas kisah pribadi tiga orang yang menghadapi masalah kulit yang unik.</desc>
-	</programme>
-	<programme start="20261128031500 +0000" stop="20261128041500 +0000" channel="Lifetime">
-		<title lang="en">Dr. Pimple: Breaking S1, Ep 12</title>
-		<desc lang="en">berjanji akan mengupas kisah pribadi tiga orang yang menghadapi masalah kulit yang unik.</desc>
-	</programme>
-	<programme start="20261128041500 +0000" stop="20261128044500 +0000" channel="Lifetime">
-		<title lang="en">1,000 Ways To Dine, Ep 19</title>
-		<desc lang="en">Pembawa acara Michael Yo menjelajahi beberapa tempat makan paling tidak biasa di dunia.</desc>
-	</programme>
-	<programme start="20261128044500 +0000" stop="20261128051500 +0000" channel="Lifetime">
-		<title lang="en">1,000 Ways To Dine, Ep 20</title>
-		<desc lang="en">Pembawa acara Michael Yo menjelajahi beberapa tempat makan paling tidak biasa di dunia.</desc>
-	</programme>
-	<programme start="20261128051500 +0000" stop="20261128054500 +0000" channel="Lifetime">
-		<title lang="en">Oceanfront Property S1, Ep 1</title>
-		<desc lang="en">Dawn bertemu Carey saat bekerja di Pantai Barat, tempat mereka memulai kehidupan keluarga; kini, setelah Carey pensiun, Dawn telah meyakinkannya untuk pindah kembali ke kampung halaman bersama dirinya di Pantai Timur; satu-satunya syarat Carey adalah tinggal di tepi laut.</desc>
-	</programme>
-	<programme start="20261128054500 +0000" stop="20261128061500 +0000" channel="Lifetime">
-		<title lang="en">Oceanfront Property S1, Ep 2</title>
-		<desc lang="en">Dawn bertemu Carey saat bekerja di Pantai Barat, tempat mereka memulai kehidupan keluarga; kini, setelah Carey pensiun, Dawn telah meyakinkannya untuk pindah kembali ke kampung halaman bersama dirinya di Pantai Timur; satu-satunya syarat Carey adalah tinggal di tepi laut.</desc>
-	</programme>
-	<programme start="20261128061500 +0000" stop="20261128064500 +0000" channel="Lifetime">
-		<title lang="en">Oceanfront Property S1, Ep 3</title>
-		<desc lang="en">Dawn bertemu Carey saat bekerja di Pantai Barat, tempat mereka memulai kehidupan keluarga; kini, setelah Carey pensiun, Dawn telah meyakinkannya untuk pindah kembali ke kampung halaman bersama dirinya di Pantai Timur; satu-satunya syarat Carey adalah tinggal di tepi laut.</desc>
-	</programme>
-	<programme start="20261128064500 +0000" stop="20261128071000 +0000" channel="Lifetime">
-		<title lang="en">Oceanfront Property S1, Ep 4</title>
-		<desc lang="en">Dawn bertemu Carey saat bekerja di Pantai Barat, tempat mereka memulai kehidupan keluarga; kini, setelah Carey pensiun, Dawn telah meyakinkannya untuk pindah kembali ke kampung halaman bersama dirinya di Pantai Timur; satu-satunya syarat Carey adalah tinggal di tepi laut.</desc>
-	</programme>
-	<programme start="20261128071000 +0000" stop="20261128073500 +0000" channel="Lifetime">
-		<title lang="en">Oceanfront Property S1, Ep 5</title>
-		<desc lang="en">Dawn bertemu Carey saat bekerja di Pantai Barat, tempat mereka memulai kehidupan keluarga; kini, setelah Carey pensiun, Dawn telah meyakinkannya untuk pindah kembali ke kampung halaman bersama dirinya di Pantai Timur; satu-satunya syarat Carey adalah tinggal di tepi laut.</desc>
-	</programme>
-	<programme start="20261128073500 +0000" stop="20261128083500 +0000" channel="Lifetime">
-		<title lang="en">MasterChef Australia S18, Ep 33</title>
-		<desc lang="en">Para kontestan yang kembali berkompetisi memperebutkan gelar juara dan hadiah sebesar A$250.000. Acara ini dipandu oleh Andy Allen, Sofia Levin, Jean‑Christophe Novelli, dan Poh Ling Yeow, dengan Gordon Ramsay yang membuka kompetisi.</desc>
-	</programme>
-	<programme start="20261128083500 +0000" stop="20261128093500 +0000" channel="Lifetime">
-		<title lang="en">MasterChef Australia S18, Ep 34</title>
-		<desc lang="en">Para kontestan yang kembali berkompetisi memperebutkan gelar juara dan hadiah sebesar A$250.000. Acara ini dipandu oleh Andy Allen, Sofia Levin, Jean‑Christophe Novelli, dan Poh Ling Yeow, dengan Gordon Ramsay yang membuka kompetisi.</desc>
 	</programme>
 	<programme start="20261128093500 +0000" stop="20261128104000 +0000" channel="Lifetime">
 		<title lang="en">MasterChef Australia S18, Ep 35</title>
@@ -8563,20 +7872,8 @@
 		<title lang="en">MasterChef Australia S18, Ep 38</title>
 		<desc lang="en">44 kontestan alumni kembali bersaing untuk gelar dan hadiah A$250.000. Dipandu juri Andy Allen, Sofia Levin, Jean-Christophe Novelli, dan Poh Ling Yeow, dibuka oleh Gordon Ramsay.</desc>
 	</programme>
-	<programme start="20261128140000 +0000" stop="20261128153500 +0000" channel="Lifetime">
-		<title lang="en">Taken At A Truck Stop</title>
-		<desc lang="en">Seorang sopir truk yang gigih menggerakkan jaringan dan pengikutnya di media sosial untuk mencari keponakannya yang hilang ketika upaya polisi menemui jalan buntu, sehingga mengungkap kenyataan pahit mengenai bahaya dunia maya dan bias rasial dalam kasus orang hilang.</desc>
-	</programme>
 	<programme start="20261128153500 +0000" stop="20261128171000 +0000" channel="Lifetime">
 		<title lang="en">Killer Fortune Teller</title>
-	</programme>
-	<programme start="20261128171000 +0000" stop="20261128184500 +0000" channel="Lifetime">
-		<title lang="en">Eat Pray Lie</title>
-		<desc lang="en">Setelah mengetahui bahwa suaminya berselingkuh, Sophia memutuskan untuk mengikuti retret Terapi Yoga di lokasi terpencil guna menenangkan diri dan memulai hidup baru. Namun tanpa ia sadari, selama berada di tempat yang terisolasi tersebut, seseorang terus mengawasi dan merekam setiap gerak-geriknya.</desc>
-	</programme>
-	<programme start="20261128184500 +0000" stop="20261128202500 +0000" channel="Lifetime">
-		<title lang="en">Murder At The Hotel</title>
-		<desc lang="en">Terjebak di sebuah hotel akibat badai salju, seorang wanita bertemu kembali dengan cinta masa SMA-nya. Saat suami dan putrinya menghilang, ia harus mengungkap rahasia masa lalu, menghadapi bahaya, dan mencari keluarganya tanpa tahu siapa yang bisa dipercaya.</desc>
 	</programme>
 	<programme start="20261128202500 +0000" stop="20261128220500 +0000" channel="Lifetime">
 		<title lang="en">Don't Scream, It's Me</title>
@@ -8771,10 +8068,6 @@
 	<programme start="20261130163500 +0000" stop="20261130173500 +0000" channel="Lifetime">
 		<title lang="en">Dr. Pimple: Breaking S1, Ep 9</title>
 		<desc lang="en">berjanji akan mengupas kisah pribadi tiga orang yang menghadapi masalah kulit yang unik.</desc>
-	</programme>
-	<programme start="20261128000000 +0000" stop="20261128020000 +0000" channel="VisionPrime">
-		<title lang="en">XXL: Double Extra Large</title>
-		<desc lang="en">Kasep didaulat meneruskan kepemimpinan ayahnya di geng berlatar etnis Sunda, Barudak Lieur. Sejak ayah Kasep menghilang tak tentu rimbanya, Barudak Lieur mengalami krisis karena terus menerus ditekan oleh geng saingan yang bernama Wong Kenthir pimpinan Soemanto. Tanggung jawab terasa berat untuk dipikul Kasep. Salah satu alasannya, Kasep merasa rendah diri karena ukuran alat kelaminnya tidak menunjang.</desc>
 	</programme>
 	<programme start="20261128020000 +0000" stop="20261128040000 +0000" channel="VisionPrime">
 		<title lang="en">Terikat Janji</title>
@@ -9401,15 +8694,6 @@
 		<title lang="en">Real Housewives Of..., Ep 13</title>
 		<desc lang="en">Dalam sekejap mata, Diane Lockhart, seorang pengacara, kehilangan seluruh tabungannya karena penipuan. Ia kemudian terpaksa mencari pekerjaan dan memulai hidup baru.</desc>
 	</programme>
-	<programme start="20261127231500 +0000" stop="20261128005000 +0000" channel="RockAction">
-		<title lang="en">Tin Man, Pt 1</title>
-	</programme>
-	<programme start="20261128005000 +0000" stop="20261128022000 +0000" channel="RockAction">
-		<title lang="en">Tin Man, Pt 2</title>
-	</programme>
-	<programme start="20261128022000 +0000" stop="20261128035000 +0000" channel="RockAction">
-		<title lang="en">Tin Man, Pt 3</title>
-	</programme>
 	<programme start="20261128035000 +0000" stop="20261128054000 +0000" channel="RockAction">
 		<title lang="en">Daylight</title>
 		<desc lang="en">Bencana di terowongan New York saat ledakan meruntuhkan kedua ujungnya. Seorang pahlawan mencoba membantu orang-orang di dalamnya menemukan jalan keluar.</desc>
@@ -9421,31 +8705,6 @@
 	<programme start="20261128071500 +0000" stop="20261128085000 +0000" channel="RockAction">
 		<title lang="en">Behind Enemy Lines</title>
 		<desc lang="en">Seorang navigator yang kecewa, setelah ditembak jatuh di Bosnia yang dilanda perang, melarikan diri dari militer setempat dan juga seorang pembunuh, sementara komandan atasannya mempertaruhkan segalanya untuk menyelamatkannya.</desc>
-	</programme>
-	<programme start="20261128085000 +0000" stop="20261128104000 +0000" channel="RockAction">
-		<title lang="en">Ghost Rider (Rock Action)</title>
-		<desc lang="en">Seorang pemain akrobat sepeda motor yang menjual jiwanya menjadi agen pembalasan supernatural.</desc>
-	</programme>
-	<programme start="20261128104000 +0000" stop="20261128125500 +0000" channel="RockAction">
-		<title lang="en">L.A. Confidential (Rock Action)</title>
-		<desc lang="en">Seiring meningkatnya korupsi di Los Angeles tahun 1950-an, tiga polisi—satu yang taat aturan, satu yang brutal, dan satu yang bejat menyelidiki serangkaian pembunuhan dengan cara keadilan mereka sendiri.</desc>
-	</programme>
-	<programme start="20261128125500 +0000" stop="20261128143000 +0000" channel="RockAction">
-		<title lang="en">7500 (Rock Action)</title>
-		<desc lang="en">Ketika teroris mencoba menguasai penerbangan Berlin-Paris, seorang kopilot Amerika yang lembut tutur katanya berjuang untuk menyelamatkan nyawa para penumpang dan awak pesawat sambil menjalin hubungan yang mengejutkan dengan salah satu pembajak.</desc>
-	</programme>
-	<programme start="20261128143000 +0000" stop="20261128160500 +0000" channel="RockAction">
-		<title lang="en">Tin Man, Pt 1</title>
-	</programme>
-	<programme start="20261128160500 +0000" stop="20261128173500 +0000" channel="RockAction">
-		<title lang="en">Tin Man, Pt 2</title>
-	</programme>
-	<programme start="20261128173500 +0000" stop="20261128191000 +0000" channel="RockAction">
-		<title lang="en">Tin Man, Pt 3</title>
-	</programme>
-	<programme start="20261128191000 +0000" stop="20261128205500 +0000" channel="RockAction">
-		<title lang="en">Across The Tracks</title>
-		<desc lang="en">Dua bersaudara: yang satu seorang pemalas pengedar narkoba, sementara yang lain adalah "anak teladan" yang pekerja keras. Ketika yang satu mulai memperbaiki diri dengan menjadi bintang atletik di sekolah menengah, yang lain merasa iri dan terjerumus ke dalam alkohol.</desc>
 	</programme>
 	<programme start="20261128205500 +0000" stop="20261128223500 +0000" channel="RockAction">
 		<title lang="en">The Dark Tower</title>
@@ -9547,45 +8806,8 @@
 		<title lang="en">The Chronicles Of Riddick</title>
 		<desc lang="en">Penjahat yang dicari Richard Bruno Riddick tiba di sebuah planet bernama Helion Prime dan mendapati dirinya berhadapan dengan kekaisaran penjajah yang disebut Necromongers, pasukan yang berencana untuk mengubah agama atau membunuh semua manusia di alam semesta.</desc>
 	</programme>
-	<programme start="20261127234500 +0000" stop="20261128004000 +0000" channel="CrimeInvestigation">
-		<title lang="en">Murder At The Motel S1, Ep 7</title>
-	</programme>
-	<programme start="20261128004000 +0000" stop="20261128013500 +0000" channel="CrimeInvestigation">
-		<title lang="en">Taking The Stand S2, Ep 1</title>
-		<desc lang="en">Seorang polisi Dallas yang sedang tak bertugas, Amber Guyger, menembak seorang pria di dalam apartemennya. Para juri pun harus memutuskan apakah hal itu pembunuhan atau kesalahan yang tragis.</desc>
-	</programme>
-	<programme start="20261128013500 +0000" stop="20261128023000 +0000" channel="CrimeInvestigation">
-		<title lang="en">Undercover: On Tape, Ep 5</title>
-		<desc lang="en">Undercover: Caught on Tape' karya Green Leaf Productions mengupas kisah-kisah nyata seputar tugas polisi penyamaran yang berbahaya melalui wawancara dengan para detektif, rekaman video, dan rekaman audio para petugas polisi saat mereka bertugas.</desc>
-	</programme>
-	<programme start="20261128023000 +0000" stop="20261128032500 +0000" channel="CrimeInvestigation">
-		<title lang="en">Ozark Law S1, Ep 5</title>
-	</programme>
 	<programme start="20261128032500 +0000" stop="20261128042000 +0000" channel="CrimeInvestigation">
 		<title lang="en">Killer Investigations S1, Ep 8</title>
-	</programme>
-	<programme start="20261128042000 +0000" stop="20261128051500 +0000" channel="CrimeInvestigation">
-		<title lang="en">Accused: Did I Do It?, Ep 9</title>
-		<desc lang="en">Kisah orang pertama dari terdakwa sendiri, penegak hukum, dan para saksi membawa pemirsa ke dalam kejahatan itu sendiri, menelusuri setiap langkah prosesnya, untuk menjawab pertanyaan: apakah saya yang melakukannya?</desc>
-	</programme>
-	<programme start="20261128051500 +0000" stop="20261128061000 +0000" channel="CrimeInvestigation">
-		<title lang="en">Accused: Did I Do It?, Ep 10</title>
-		<desc lang="en">Kisah orang pertama dari terdakwa sendiri, penegak hukum, dan para saksi membawa pemirsa ke dalam kejahatan itu sendiri, menelusuri setiap langkah prosesnya, untuk menjawab pertanyaan: apakah saya yang melakukannya?</desc>
-	</programme>
-	<programme start="20261128061000 +0000" stop="20261128063500 +0000" channel="CrimeInvestigation">
-		<title lang="en">Court Cam S6, Ep 161</title>
-		<desc lang="en">Seorang pengacara mengalami masalah sebelum ia melangkah ke ruang sidang, seorang suami diadili atas pembunuhan mantan istrinya, percobaan pelarian di ruang sidang berakhir dengan perkelahian, dan masih banyak lagi.</desc>
-	</programme>
-	<programme start="20261128063500 +0000" stop="20261128070500 +0000" channel="CrimeInvestigation">
-		<title lang="en">Court Cam S6, Ep 163</title>
-		<desc lang="en">Seorang pengacara mengalami masalah sebelum ia melangkah ke ruang sidang, seorang suami diadili atas pembunuhan mantan istrinya, percobaan pelarian di ruang sidang berakhir dengan perkelahian, dan masih banyak lagi.</desc>
-	</programme>
-	<programme start="20261128070500 +0000" stop="20261128080000 +0000" channel="CrimeInvestigation">
-		<title lang="en">Alaska State Troopers S9, Ep 6</title>
-		<desc lang="en">Kamera-kamera mengikuti para petugas patroli saat mereka menjaga keamanan jalanan dan memastikan para pemburu bertindak jujur, sekaligus memanfaatkan pemandangan menakjubkan yang menjadi "kantor" para petugas Patroli Negara Bagian Alaska.</desc>
-	</programme>
-	<programme start="20261128080000 +0000" stop="20261128085500 +0000" channel="CrimeInvestigation">
-		<title lang="en">Murder At The Motel S1, Ep 7</title>
 	</programme>
 	<programme start="20261128085500 +0000" stop="20261128094500 +0000" channel="CrimeInvestigation">
 		<title lang="en">Interrogation Raw S2, Ep 18</title>
@@ -9844,24 +9066,6 @@
 	<programme start="20261128013000 +0000" stop="20261128020000 +0000" channel="OutdoorChannel">
 		<title lang="en">Feral S1, Ep 2</title>
 	</programme>
-	<programme start="20261128020000 +0000" stop="20261128023000 +0000" channel="OutdoorChannel">
-		<title lang="en">Brave Wilderness S2, Ep 13</title>
-		<desc lang="en">Pada musim kedua, petualang alam liar Coyote Peterson menjelajahi berbagai habitat untuk menemukan makhluk-makhluk menakjubkan. Melalui interaksi langsung dan eksplorasi mendalam, ia mengedukasi penonton tentang perilaku hewan, ekosistem, serta pentingnya konservasi sambil menghadirkan pengalaman satwa liar yang seru dan menarik.</desc>
-	</programme>
-	<programme start="20261128023000 +0000" stop="20261128030000 +0000" channel="OutdoorChannel">
-		<title lang="en">Brave Wilderness S2, Ep 14</title>
-		<desc lang="en">Pada musim kedua, petualang alam liar Coyote Peterson menjelajahi berbagai habitat untuk menemukan makhluk-makhluk menakjubkan. Melalui interaksi langsung dan eksplorasi mendalam, ia mengedukasi penonton tentang perilaku hewan, ekosistem, serta pentingnya konservasi sambil menghadirkan pengalaman satwa liar yang seru dan menarik.</desc>
-	</programme>
-	<programme start="20261128030000 +0000" stop="20261128040000 +0000" channel="OutdoorChannel">
-		<title lang="en">Brave Wilderness S2, Ep 15</title>
-		<desc lang="en">Pada musim kedua, petualang alam liar Coyote Peterson menjelajahi berbagai habitat untuk menemukan makhluk-makhluk menakjubkan. Melalui interaksi langsung dan eksplorasi mendalam, ia mengedukasi penonton tentang perilaku hewan, ekosistem, serta pentingnya konservasi sambil menghadirkan pengalaman satwa liar yang seru dan menarik.</desc>
-	</programme>
-	<programme start="20261128040000 +0000" stop="20261128050000 +0000" channel="OutdoorChannel">
-		<title lang="en">Trucking Hell S2, Ep 3</title>
-	</programme>
-	<programme start="20261128050000 +0000" stop="20261128060000 +0000" channel="OutdoorChannel">
-		<title lang="en">Trucking Hell S2, Ep 4</title>
-	</programme>
 	<programme start="20261128060000 +0000" stop="20261128063000 +0000" channel="OutdoorChannel">
 		<title lang="en">Billy Goes North S1, Ep 5</title>
 	</programme>
@@ -9873,18 +9077,6 @@
 	</programme>
 	<programme start="20261128073000 +0000" stop="20261128080000 +0000" channel="OutdoorChannel">
 		<title lang="en">Feral S1, Ep 2</title>
-	</programme>
-	<programme start="20261128080000 +0000" stop="20261128083000 +0000" channel="OutdoorChannel">
-		<title lang="en">Brave Wilderness S2, Ep 13</title>
-		<desc lang="en">Pada musim kedua, petualang alam liar Coyote Peterson menjelajahi berbagai habitat untuk menemukan makhluk-makhluk menakjubkan. Melalui interaksi langsung dan eksplorasi mendalam, ia mengedukasi penonton tentang perilaku hewan, ekosistem, serta pentingnya konservasi sambil menghadirkan pengalaman satwa liar yang seru dan menarik.</desc>
-	</programme>
-	<programme start="20261128083000 +0000" stop="20261128090000 +0000" channel="OutdoorChannel">
-		<title lang="en">Brave Wilderness S2, Ep 14</title>
-		<desc lang="en">Pada musim kedua, petualang alam liar Coyote Peterson menjelajahi berbagai habitat untuk menemukan makhluk-makhluk menakjubkan. Melalui interaksi langsung dan eksplorasi mendalam, ia mengedukasi penonton tentang perilaku hewan, ekosistem, serta pentingnya konservasi sambil menghadirkan pengalaman satwa liar yang seru dan menarik.</desc>
-	</programme>
-	<programme start="20261128090000 +0000" stop="20261128100000 +0000" channel="OutdoorChannel">
-		<title lang="en">Brave Wilderness S2, Ep 15</title>
-		<desc lang="en">Pada musim kedua, petualang alam liar Coyote Peterson menjelajahi berbagai habitat untuk menemukan makhluk-makhluk menakjubkan. Melalui interaksi langsung dan eksplorasi mendalam, ia mengedukasi penonton tentang perilaku hewan, ekosistem, serta pentingnya konservasi sambil menghadirkan pengalaman satwa liar yang seru dan menarik.</desc>
 	</programme>
 	<programme start="20261128100000 +0000" stop="20261128110000 +0000" channel="OutdoorChannel">
 		<title lang="en">Save This Shark S1, Ep 1</title>
@@ -10389,87 +9581,6 @@
 		<title lang="en">Blue Planet S3, Ep 5</title>
 		<desc lang="en">Seri Blue Planet edisi ketiga ini memanfaatkan kemajuan teknologi kamera dan penemuan ilmiah untuk mengungkap keajaiban-keajaiban baru lautan di berbagai wilayah, mulai dari laut tropis, laut musiman, laut kutub, laut lepas, hingga laut dalam.</desc>
 	</programme>
-	<programme start="20261127235000 +0000" stop="20261128001500 +0000" channel="GlobalTrekker">
-		<title lang="en">New Zealand Food Story S3, Ep 1</title>
-	</programme>
-	<programme start="20261128001500 +0000" stop="20261128004000 +0000" channel="GlobalTrekker">
-		<title lang="en">New Zealand Food Story S3, Ep 2</title>
-	</programme>
-	<programme start="20261128004000 +0000" stop="20261128010500 +0000" channel="GlobalTrekker">
-		<title lang="en">New Zealand Food Story S3, Ep 3</title>
-	</programme>
-	<programme start="20261128010500 +0000" stop="20261128013000 +0000" channel="GlobalTrekker">
-		<title lang="en">New Zealand Food Story S3, Ep 4</title>
-	</programme>
-	<programme start="20261128013000 +0000" stop="20261128015500 +0000" channel="GlobalTrekker">
-		<title lang="en">New Zealand Food Story S3, Ep 5</title>
-	</programme>
-	<programme start="20261128015500 +0000" stop="20261128022000 +0000" channel="GlobalTrekker">
-		<title lang="en">New Zealand Food Story S3, Ep 6</title>
-	</programme>
-	<programme start="20261128022000 +0000" stop="20261128031000 +0000" channel="GlobalTrekker">
-		<title lang="en">Ainsley Eats The Streets, Ep 5</title>
-	</programme>
-	<programme start="20261128031000 +0000" stop="20261128035500 +0000" channel="GlobalTrekker">
-		<title lang="en">Ainsley Eats The Streets, Ep 6</title>
-	</programme>
-	<programme start="20261128035500 +0000" stop="20261128044500 +0000" channel="GlobalTrekker">
-		<title lang="en">Ainsley Eats The Streets, Ep 7</title>
-	</programme>
-	<programme start="20261128044500 +0000" stop="20261128053000 +0000" channel="GlobalTrekker">
-		<title lang="en">Ainsley Eats The Streets, Ep 8</title>
-	</programme>
-	<programme start="20261128053000 +0000" stop="20261128062000 +0000" channel="GlobalTrekker">
-		<title lang="en">Ainsley Eats The Streets, Ep 9</title>
-	</programme>
-	<programme start="20261128062000 +0000" stop="20261128071000 +0000" channel="GlobalTrekker">
-		<title lang="en">Ainsley Eats The Streets, Ep 10</title>
-	</programme>
-	<programme start="20261128071000 +0000" stop="20261128074000 +0000" channel="GlobalTrekker">
-		<title lang="en">Destination Flavour China, Ep 1</title>
-	</programme>
-	<programme start="20261128074000 +0000" stop="20261128081000 +0000" channel="GlobalTrekker">
-		<title lang="en">Destination Flavour China, Ep 2</title>
-	</programme>
-	<programme start="20261128081000 +0000" stop="20261128084000 +0000" channel="GlobalTrekker">
-		<title lang="en">Destination Flavour China, Ep 3</title>
-	</programme>
-	<programme start="20261128084000 +0000" stop="20261128091000 +0000" channel="GlobalTrekker">
-		<title lang="en">Destination Flavour China, Ep 4</title>
-	</programme>
-	<programme start="20261128091000 +0000" stop="20261128094000 +0000" channel="GlobalTrekker">
-		<title lang="en">Destination Flavour China, Ep 1</title>
-	</programme>
-	<programme start="20261128094000 +0000" stop="20261128100500 +0000" channel="GlobalTrekker">
-		<title lang="en">New Zealand Food Story S3, Ep 1</title>
-	</programme>
-	<programme start="20261128100500 +0000" stop="20261128103000 +0000" channel="GlobalTrekker">
-		<title lang="en">New Zealand Food Story S3, Ep 2</title>
-	</programme>
-	<programme start="20261128103000 +0000" stop="20261128105500 +0000" channel="GlobalTrekker">
-		<title lang="en">New Zealand Food Story S3, Ep 3</title>
-	</programme>
-	<programme start="20261128105500 +0000" stop="20261128112000 +0000" channel="GlobalTrekker">
-		<title lang="en">New Zealand Food Story S3, Ep 4</title>
-	</programme>
-	<programme start="20261128112000 +0000" stop="20261128114500 +0000" channel="GlobalTrekker">
-		<title lang="en">New Zealand Food Story S3, Ep 5</title>
-	</programme>
-	<programme start="20261128114500 +0000" stop="20261128121000 +0000" channel="GlobalTrekker">
-		<title lang="en">New Zealand Food Story S3, Ep 6</title>
-	</programme>
-	<programme start="20261128121000 +0000" stop="20261128130500 +0000" channel="GlobalTrekker">
-		<title lang="en">Sounds Of Nature, Ep 1</title>
-		<desc lang="en">Dalam miniseri tiga bagian ini, pemirsa diajak mengikuti para ahli dunia untuk menjelajahi suara-suara yang dihasilkan oleh hewan bawah laut, burung, serta berbagai hewan dan serangga yang hidup di darat. Serial ini menampilkan tiga lingkungan alami, yaitu laut, langit, dan daratan.</desc>
-	</programme>
-	<programme start="20261128130500 +0000" stop="20261128140000 +0000" channel="GlobalTrekker">
-		<title lang="en">Sounds Of Nature, Ep 2</title>
-		<desc lang="en">Dalam miniseri tiga bagian ini, pemirsa diajak mengikuti para ahli dunia untuk menjelajahi suara-suara yang dihasilkan oleh hewan bawah laut, burung, serta berbagai hewan dan serangga yang hidup di darat. Serial ini menampilkan tiga lingkungan alami, yaitu laut, langit, dan daratan.</desc>
-	</programme>
-	<programme start="20261128140000 +0000" stop="20261128145500 +0000" channel="GlobalTrekker">
-		<title lang="en">Sounds Of Nature, Ep 3</title>
-		<desc lang="en">Dalam miniseri tiga bagian ini, pemirsa diajak mengikuti para ahli dunia untuk menjelajahi suara-suara yang dihasilkan oleh hewan bawah laut, burung, serta berbagai hewan dan serangga yang hidup di darat. Serial ini menampilkan tiga lingkungan alami, yaitu laut, langit, dan daratan.</desc>
-	</programme>
 	<programme start="20261128145500 +0000" stop="20261128154500 +0000" channel="GlobalTrekker">
 		<title lang="en">Wildest Survival, Ep 3</title>
 	</programme>
@@ -10939,83 +10050,11 @@
 		<title lang="en">Hazardous History S1, Ep 7</title>
 		<desc lang="en">Perjalanan nostalgia dari masa lalu Amerika, mengungkap aktivitas dan produk sehari-hari yang mengejutkan, mulai dari mainan berbahaya hingga barang-barang rumah tangga yang membahayakan, dulu yang dianggap normal kini tak terbayangkan dalam masyarakat modern.</desc>
 	</programme>
-	<programme start="20261127232000 +0000" stop="20261128001500 +0000" channel="LoveNature">
-		<title lang="en">Undiscovered Vistas S2, Ep 1</title>
-	</programme>
-	<programme start="20261128001500 +0000" stop="20261128011000 +0000" channel="LoveNature">
-		<title lang="en">Undiscovered Vistas S2, Ep 2</title>
-	</programme>
-	<programme start="20261128011000 +0000" stop="20261128020500 +0000" channel="LoveNature">
-		<title lang="en">Undiscovered Vistas S2, Ep 3</title>
-	</programme>
-	<programme start="20261128020500 +0000" stop="20261128030000 +0000" channel="LoveNature">
-		<title lang="en">Undiscovered Vistas S2, Ep 4</title>
-	</programme>
-	<programme start="20261128030000 +0000" stop="20261128035000 +0000" channel="LoveNature">
-		<title lang="en">Undiscovered Vistas S2, Ep 5</title>
-	</programme>
-	<programme start="20261128035000 +0000" stop="20261128044000 +0000" channel="LoveNature">
-		<title lang="en">Undiscovered Vistas S2, Ep 6</title>
-	</programme>
-	<programme start="20261128044000 +0000" stop="20261128053500 +0000" channel="LoveNature">
-		<title lang="en">Rooted S1, Ep 1</title>
-	</programme>
-	<programme start="20261128053500 +0000" stop="20261128063000 +0000" channel="LoveNature">
-		<title lang="en">Rooted S1, Ep 2</title>
-	</programme>
-	<programme start="20261128063000 +0000" stop="20261128072500 +0000" channel="LoveNature">
-		<title lang="en">Rooted S1, Ep 3</title>
-	</programme>
-	<programme start="20261128072500 +0000" stop="20261128082000 +0000" channel="LoveNature">
-		<title lang="en">Rooted S1, Ep 4</title>
-	</programme>
-	<programme start="20261128082000 +0000" stop="20261128091500 +0000" channel="LoveNature">
-		<title lang="en">Rooted S1, Ep 5</title>
-	</programme>
-	<programme start="20261128091500 +0000" stop="20261128101000 +0000" channel="LoveNature">
-		<title lang="en">Boss Shark</title>
-	</programme>
-	<programme start="20261128101000 +0000" stop="20261128110500 +0000" channel="LoveNature">
-		<title lang="en">Super Shark Highway S1, Ep 1</title>
-	</programme>
 	<programme start="20261128110500 +0000" stop="20261128120000 +0000" channel="LoveNature">
 		<title lang="en">Super Shark Highway S1, Ep 2</title>
 	</programme>
-	<programme start="20261128120000 +0000" stop="20261128125500 +0000" channel="LoveNature">
-		<title lang="en">Super Shark Highway S1, Ep 3</title>
-	</programme>
-	<programme start="20261128125500 +0000" stop="20261128135000 +0000" channel="LoveNature">
-		<title lang="en">Super Shark Highway S1, Ep 4</title>
-	</programme>
-	<programme start="20261128135000 +0000" stop="20261128144500 +0000" channel="LoveNature">
-		<title lang="en">Super Shark Highway S1, Ep 5</title>
-	</programme>
-	<programme start="20261128144500 +0000" stop="20261128154000 +0000" channel="LoveNature">
-		<title lang="en">Super Shark Highway S1, Ep 6</title>
-	</programme>
-	<programme start="20261128154000 +0000" stop="20261128163500 +0000" channel="LoveNature">
-		<title lang="en">Boss Shark</title>
-	</programme>
-	<programme start="20261128163500 +0000" stop="20261128172500 +0000" channel="LoveNature">
-		<title lang="en">Super Shark Highway S1, Ep 1</title>
-	</programme>
 	<programme start="20261128172500 +0000" stop="20261128182000 +0000" channel="LoveNature">
 		<title lang="en">Super Shark Highway S1, Ep 2</title>
-	</programme>
-	<programme start="20261128182000 +0000" stop="20261128191500 +0000" channel="LoveNature">
-		<title lang="en">Super Shark Highway S1, Ep 3</title>
-	</programme>
-	<programme start="20261128191500 +0000" stop="20261128201000 +0000" channel="LoveNature">
-		<title lang="en">Super Shark Highway S1, Ep 4</title>
-	</programme>
-	<programme start="20261128201000 +0000" stop="20261128210500 +0000" channel="LoveNature">
-		<title lang="en">Super Shark Highway S1, Ep 5</title>
-	</programme>
-	<programme start="20261128210500 +0000" stop="20261128220000 +0000" channel="LoveNature">
-		<title lang="en">Super Shark Highway S1, Ep 6</title>
-	</programme>
-	<programme start="20261128220000 +0000" stop="20261128222500 +0000" channel="LoveNature">
-		<title lang="en">Battle Of The Alphas S1, Ep 4</title>
 	</programme>
 	<programme start="20261128222500 +0000" stop="20261128232000 +0000" channel="LoveNature">
 		<title lang="en">Kenya Wildlife Diaries S1, Ep 2</title>
@@ -12966,50 +12005,6 @@
 		<title lang="en">FIM MotoMini World Series</title>
 		<desc lang="en">Para pembalap muda menunjukkan kecepatan, teknik, dan kemampuan balap menggunakan motor mini sekaligus memperoleh pengalaman untuk mengembangkan potensi menuju kompetisi internasional.</desc>
 	</programme>
-	<programme start="20261128000000 +0000" stop="20261128020000 +0000" channel="FightSports">
-		<title lang="en">Greatest Classics S1, Ep 47</title>
-		<desc lang="en">FIGHT SPORTS mempersembahkan episode Greatest Classics yang menarik lainnya, menghadirkan lebih banyak aksi yang menampilkan para petinju terhebat dalam sejarah tinju. Salah satu petinju terhebat sepanjang masa akan tampil hanya satu tahun setelah menjalani debut profesionalnya, saat "Pretty Boy" dengan rekor 10-0, Floyd Mayweather - jauh sebelum ia menjadi "Money" - akan menghadapi ujian berat melawan Felipe Garcia dari Meksiko. Mayweather telah menunjukkan bakat yang akan membuatnya menjadi superstar dunia, dengan kecepatan kilat, pertahanan yang luar biasa, dan kekuatan yang mengejutkan untuk pria seukurannya. Saksikan Floyd Mayweather yang masih berusia 20 tahun dalam episode Greatest Classics, di FIGHT SPORTS.</desc>
-	</programme>
-	<programme start="20261128020000 +0000" stop="20261128023000 +0000" channel="FightSports">
-		<title lang="en">Knockouts!: Ortiz Vs Maidana</title>
-		<desc lang="en">Pertandingan utama dalam episode ini adalah pertarungan antara dua atlet pencetak KO, saat Victor Ortiz, yang datang dengan delapan kemenangan KO beruntun, akan menghadapi Marcos Maidana, yang telah mencetak KO dalam 24 dari 25 kemenangannya. Pemenang dari laga ini akan dinobatkan sebagai juara sementara kelas welter ringan WBA.</desc>
-	</programme>
-	<programme start="20261128023000 +0000" stop="20261128030000 +0000" channel="FightSports">
-		<title lang="en">FS Grand Sumo S13, Ep 2</title>
-		<desc lang="en">Program yang menyajikan olahraga sumo dengan cara yang autentik, mendalam, dan menghibur dengan membahas peraturan, peringkat, pertarungan, dan banyak lagi.</desc>
-	</programme>
-	<programme start="20261128030000 +0000" stop="20261128040000 +0000" channel="FightSports">
-		<title lang="en">WCK: Clay Vs Garlits</title>
-		<desc lang="en">WCK: Clay vs Garlits menghadirkan aksi kickboxing penuh intensitas dengan tendangan keras, kombinasi pukulan cepat, dan strategi bertarung yang efektif. Kedua petarung berusaha mendominasi pertandingan untuk meraih kemenangan meyakinkan.</desc>
-	</programme>
-	<programme start="20261128040000 +0000" stop="20261128050000 +0000" channel="FightSports">
-		<title lang="en">FS MMA: Zentsov Vs Midoux</title>
-		<desc lang="en">Pertarungan FS MMA: Zentsov vs Midoux menampilkan duel berat antar dua petarung tangguh dengan gaya bertarung yang kontras.</desc>
-	</programme>
-	<programme start="20261128050000 +0000" stop="20261128060000 +0000" channel="FightSports">
-		<title lang="en">Mega Fights In 60 S1, Ep 9</title>
-		<desc lang="en">Mega Fights In 60 S1 adalah sebuah program dokumenter atau highlight show yang merangkum aksi-aksi penting dari pertarungan populer (baik tinju maupun MMA).</desc>
-	</programme>
-	<programme start="20261128060000 +0000" stop="20261128080000 +0000" channel="FightSports">
-		<title lang="en">Greatest Classics S1, Ep 47</title>
-		<desc lang="en">FIGHT SPORTS mempersembahkan episode Greatest Classics yang menarik lainnya, menghadirkan lebih banyak aksi yang menampilkan para petinju terhebat dalam sejarah tinju. Salah satu petinju terhebat sepanjang masa akan tampil hanya satu tahun setelah menjalani debut profesionalnya, saat "Pretty Boy" dengan rekor 10-0, Floyd Mayweather - jauh sebelum ia menjadi "Money" - akan menghadapi ujian berat melawan Felipe Garcia dari Meksiko. Mayweather telah menunjukkan bakat yang akan membuatnya menjadi superstar dunia, dengan kecepatan kilat, pertahanan yang luar biasa, dan kekuatan yang mengejutkan untuk pria seukurannya. Saksikan Floyd Mayweather yang masih berusia 20 tahun dalam episode Greatest Classics, di FIGHT SPORTS.</desc>
-	</programme>
-	<programme start="20261128080000 +0000" stop="20261128083000 +0000" channel="FightSports">
-		<title lang="en">Knockouts!: Ortiz Vs Maidana</title>
-		<desc lang="en">Pertandingan utama dalam episode ini adalah pertarungan antara dua atlet pencetak KO, saat Victor Ortiz, yang datang dengan delapan kemenangan KO beruntun, akan menghadapi Marcos Maidana, yang telah mencetak KO dalam 24 dari 25 kemenangannya. Pemenang dari laga ini akan dinobatkan sebagai juara sementara kelas welter ringan WBA.</desc>
-	</programme>
-	<programme start="20261128083000 +0000" stop="20261128090000 +0000" channel="FightSports">
-		<title lang="en">FS Grand Sumo S13, Ep 2</title>
-		<desc lang="en">Program yang menyajikan olahraga sumo dengan cara yang autentik, mendalam, dan menghibur dengan membahas peraturan, peringkat, pertarungan, dan banyak lagi.</desc>
-	</programme>
-	<programme start="20261128090000 +0000" stop="20261128100000 +0000" channel="FightSports">
-		<title lang="en">WCK: Clay Vs Garlits</title>
-		<desc lang="en">WCK: Clay vs Garlits menghadirkan aksi kickboxing penuh intensitas dengan tendangan keras, kombinasi pukulan cepat, dan strategi bertarung yang efektif. Kedua petarung berusaha mendominasi pertandingan untuk meraih kemenangan meyakinkan.</desc>
-	</programme>
-	<programme start="20261128100000 +0000" stop="20261128110000 +0000" channel="FightSports">
-		<title lang="en">FS MMA: Zentsov Vs Midoux</title>
-		<desc lang="en">Pertarungan FS MMA: Zentsov vs Midoux menampilkan duel berat antar dua petarung tangguh dengan gaya bertarung yang kontras.</desc>
-	</programme>
 	<programme start="20261128110000 +0000" stop="20261128133000 +0000" channel="FightSports">
 		<title lang="en">Mega Fights S1, Ep 22</title>
 		<desc lang="en">Episode kali ini menampilkan pertarungan perebutan gelar juara kelas welter IBF, Jan Zaveck, alias 'Mr Sympathicus', (31-1, 18 KO) melawan Andre Berto (27-1, 21 KO) di Beau Rivage Resort and Casino di Biloxi, Mississippi, Amerika Serikat, pada tanggal 3 September 2011. Andre Berto, yang baru saja kehilangan gelar WBC dari Victor Ortiz, ingin membalas dendam melawan Zaveck.</desc>
@@ -14763,10 +13758,6 @@
 		<title lang="en">Yang Tobat-Tobat Aja</title>
 		<desc lang="en">Yang 'Tobat-Tobat Aja' adalah sebuah program yang menggabungkan hiburan dengan nilai-nilai Islami dalam format yang ringan dan penuh makna.</desc>
 	</programme>
-	<programme start="20261128003000 +0000" stop="20261128020000 +0000" channel="MuslimTV">
-		<title lang="en">Marbot Dadakan Mengejar Jodoh</title>
-		<desc lang="en">Program religi yang menenangkan ini hadir sebagai lentera yang menerangi hati dengan hikmah dan nilai kebaikan.</desc>
-	</programme>
 	<programme start="20261128020000 +0000" stop="20261128030000 +0000" channel="MuslimTV">
 		<title lang="en">Kun Anta Mendadak Santri</title>
 		<desc lang="en">Setelah kabur dari rumah, Haikal (Ali Fikri) melarikan diri sampai harus berganti baju koko milik marbot yang sedang digantung di terminal. Ustadz Musa (Bobby Maulana) yang melihat Haikal berpakaian baju koko, salah mengiranya sebagai santri pertukaran yang harus ia dijemput. Haikal pun mendadak jadi santri karena terpaksa harus ikut agar dirinya selamat dari pengejaran.</desc>
@@ -15349,14 +14340,6 @@
 		<title lang="en">Konco Ngaso</title>
 		<desc lang="en">Alunan musik yang ceria dan penuh semangat dari Konco Ngaso, yang menggabungkan nuansa tradisional dengan sentuhan modern.</desc>
 	</programme>
-	<programme start="20261128001500 +0000" stop="20261128020000 +0000" channel="MusicTV">
-		<title lang="en">Mega Konser: Semesta Cinta</title>
-		<desc lang="en">Konser musik spektakuler bertajuk "Semesta Cinta" yang menghadirkan deretan musisi ternama dalam perayaan cinta dan harmoni.</desc>
-	</programme>
-	<programme start="20261128020000 +0000" stop="20261128034500 +0000" channel="MusicTV">
-		<title lang="en">Sule KKN Di Desa Penyanyi</title>
-		<desc lang="en">Sule anak kampung yang sering membuat onar. Suatu ketika, Ibu Sule memintanya untuk mengambil buah pisang di kebun. Namun ia ketiduran dan bermimpi ia berada di desa penyanyi. Di desa tersebut, Sule melihat seorang wanita menyanyi.</desc>
-	</programme>
 	<programme start="20261128034500 +0000" stop="20261128041500 +0000" channel="MusicTV">
 		<title lang="en">Kita Kepo</title>
 		<desc lang="en">Program yang menampilkan kabar - kabar terbaru seputar para Idola Indonesia mulai dari season terakhir hingga season - season sebelumnya.</desc>
@@ -15387,10 +14370,6 @@
 	<programme start="20261128130000 +0000" stop="20261128140000 +0000" channel="MusicTV">
 		<title lang="en">Campur Sari Now</title>
 		<desc lang="en">Musik campursari di wilayah Jawa bagian tengah hingga timur khususnya terkait dengan modifikasi alat-alat musik gamelan sehingga dapat dikombinasi dengan instrumen musik barat, atau sebaliknya.</desc>
-	</programme>
-	<programme start="20261128140000 +0000" stop="20261128153000 +0000" channel="MusicTV">
-		<title lang="en">Sule KKN Di Desa Penyanyi</title>
-		<desc lang="en">Sule anak kampung yang sering membuat onar. Suatu ketika, Ibu Sule memintanya untuk mengambil buah pisang di kebun. Namun ia ketiduran dan bermimpi ia berada di desa penyanyi. Di desa tersebut, Sule melihat seorang wanita menyanyi.</desc>
 	</programme>
 	<programme start="20261128153000 +0000" stop="20261128180000 +0000" channel="MusicTV">
 		<title lang="en">Ratu Dendang Dangdut</title>
@@ -17911,10 +16890,6 @@
 	<programme start="20261128040000 +0000" stop="20261128043000 +0000" channel="Aljazeera">
 		<title lang="en">News (L)</title>
 		<desc lang="en">France 24 merupakan kanal berita internasional yang menyiarkan berita global 24 jam penuh. Saluran ini berfokus pada politik, ekonomi, budaya, dan isu dunia internasional.</desc>
-	</programme>
-	<programme start="20261128043000 +0000" stop="20261128050000 +0000" channel="Aljazeera">
-		<title lang="en">Witness: At A Crossroads</title>
-		<desc lang="en">Dokumenter yang mengangkat kehidupan masyarakat dan berbagai isu penting di tengah perubahan besar, serta menyoroti tantangan dan pilihan yang dapat menentukan masa depan mereka.</desc>
 	</programme>
 	<programme start="20261128050000 +0000" stop="20261128053000 +0000" channel="Aljazeera">
 		<title lang="en">News (L)</title>
@@ -21478,15 +20453,8 @@
 	<programme start="20261128010000 +0000" stop="20261128011000 +0000" channel="NHK">
 		<title lang="en">NHK Newsline</title>
 	</programme>
-	<programme start="20261128011000 +0000" stop="20261128020000 +0000" channel="NHK">
-		<title lang="en">NHK World TV Special Program</title>
-	</programme>
 	<programme start="20261128020000 +0000" stop="20261128021000 +0000" channel="NHK">
 		<title lang="en">NHK Newsline</title>
-	</programme>
-	<programme start="20261128021000 +0000" stop="20261128025500 +0000" channel="NHK">
-		<title lang="en">The Professionals</title>
-		<desc lang="en">Seorang jutawan Texas yang sombong mempekerjakan empat petualang untuk menyelamatkan istrinya yang diculik dari bandit terkenal Meksiko.</desc>
 	</programme>
 	<programme start="20261128025500 +0000" stop="20261128030000 +0000" channel="NHK">
 		<title lang="en">Dining With The Chef</title>
@@ -21527,9 +20495,6 @@
 	<programme start="20261128070000 +0000" stop="20261128071000 +0000" channel="NHK">
 		<title lang="en">NHK Newsline</title>
 	</programme>
-	<programme start="20261128071000 +0000" stop="20261128080000 +0000" channel="NHK">
-		<title lang="en">NHK World TV Special Program</title>
-	</programme>
 	<programme start="20261128080000 +0000" stop="20261128081000 +0000" channel="NHK">
 		<title lang="en">NHK Newsline</title>
 	</programme>
@@ -21547,10 +20512,6 @@
 	</programme>
 	<programme start="20261128100000 +0000" stop="20261128101000 +0000" channel="NHK">
 		<title lang="en">NHK Newsline</title>
-	</programme>
-	<programme start="20261128101000 +0000" stop="20261128105500 +0000" channel="NHK">
-		<title lang="en">The Professionals</title>
-		<desc lang="en">Seorang jutawan Texas yang sombong mempekerjakan empat petualang untuk menyelamatkan istrinya yang diculik dari bandit terkenal Meksiko.</desc>
 	</programme>
 	<programme start="20261128105500 +0000" stop="20261128110000 +0000" channel="NHK">
 		<title lang="en">Dining With The Chef</title>
@@ -21576,9 +20537,6 @@
 	<programme start="20261128130000 +0000" stop="20261128131000 +0000" channel="NHK">
 		<title lang="en">NHK Newsline</title>
 	</programme>
-	<programme start="20261128131000 +0000" stop="20261128140000 +0000" channel="NHK">
-		<title lang="en">NHK World TV Special Program</title>
-	</programme>
 	<programme start="20261128140000 +0000" stop="20261128141000 +0000" channel="NHK">
 		<title lang="en">NHK Newsline</title>
 	</programme>
@@ -21593,10 +20551,6 @@
 	</programme>
 	<programme start="20261128150000 +0000" stop="20261128151000 +0000" channel="NHK">
 		<title lang="en">NHK Newsline</title>
-	</programme>
-	<programme start="20261128151000 +0000" stop="20261128155500 +0000" channel="NHK">
-		<title lang="en">The Professionals</title>
-		<desc lang="en">Seorang jutawan Texas yang sombong mempekerjakan empat petualang untuk menyelamatkan istrinya yang diculik dari bandit terkenal Meksiko.</desc>
 	</programme>
 	<programme start="20261128155500 +0000" stop="20261128160000 +0000" channel="NHK">
 		<title lang="en">Dining With The Chef</title>
@@ -21628,9 +20582,6 @@
 	<programme start="20261128190000 +0000" stop="20261128191000 +0000" channel="NHK">
 		<title lang="en">NHK Newsline</title>
 	</programme>
-	<programme start="20261128191000 +0000" stop="20261128200000 +0000" channel="NHK">
-		<title lang="en">NHK World TV Special Program</title>
-	</programme>
 	<programme start="20261128200000 +0000" stop="20261128201000 +0000" channel="NHK">
 		<title lang="en">NHK Newsline</title>
 	</programme>
@@ -21645,10 +20596,6 @@
 	</programme>
 	<programme start="20261128210000 +0000" stop="20261128211000 +0000" channel="NHK">
 		<title lang="en">NHK Newsline</title>
-	</programme>
-	<programme start="20261128211000 +0000" stop="20261128215500 +0000" channel="NHK">
-		<title lang="en">The Professionals</title>
-		<desc lang="en">Seorang jutawan Texas yang sombong mempekerjakan empat petualang untuk menyelamatkan istrinya yang diculik dari bandit terkenal Meksiko.</desc>
 	</programme>
 	<programme start="20261128215500 +0000" stop="20261128220000 +0000" channel="NHK">
 		<title lang="en">Dining With The Chef</title>
@@ -23031,28 +21978,6 @@
 	<programme start="20261128024500 +0000" stop="20261128031500 +0000" channel="ABC">
 		<title lang="en">Dr. Ann's Secret Lives</title>
 	</programme>
-	<programme start="20261128031500 +0000" stop="20261128034000 +0000" channel="ABC">
-		<title lang="en">Bondi Rescue</title>
-	</programme>
-	<programme start="20261128034000 +0000" stop="20261128043000 +0000" channel="ABC">
-		<title lang="en">Ambulance Australia</title>
-		<desc lang="en">Penonton diajak menyaksikan aksi cepat, keputusan kritis, dan tantangan yang dihadapi para tenaga medis dalam menyelamatkan nyawa. Program ini menghadirkan ketegangan, emosi, dan dedikasi tinggi dari para pahlawan medis di lapangan.</desc>
-	</programme>
-	<programme start="20261128043000 +0000" stop="20261128052500 +0000" channel="ABC">
-		<title lang="en">Iconic Australia</title>
-		<desc lang="en">Dari lanskap alam yang menakjubkan hingga warisan budaya dan sejarah yang berpengaruh, program ini menampilkan sisi-sisi unik yang menjadikan Australia dikenal di seluruh dunia.</desc>
-	</programme>
-	<programme start="20261128052500 +0000" stop="20261128061000 +0000" channel="ABC">
-		<title lang="en">Megafauna: Australia's Giants</title>
-		<desc lang="en">Program dokumenter ini mengungkap kehidupan satwa raksasa prasejarah, penyebab kepunahannya, serta bukti ilmiah yang membantu para peneliti merekonstruksi masa lalu Australia.</desc>
-	</programme>
-	<programme start="20261128061000 +0000" stop="20261128063000 +0000" channel="ABC">
-		<title lang="en">Play On</title>
-		<desc lang="en">Program ini menampilkan penampilan, kisah di balik layar, serta makna mendalam dari musik yang menghubungkan komunitas dan generasi.</desc>
-	</programme>
-	<programme start="20261128063000 +0000" stop="20261128073000 +0000" channel="ABC">
-		<title lang="en">Final Rendezvous</title>
-	</programme>
 	<programme start="20261128073000 +0000" stop="20261128080000 +0000" channel="ABC">
 		<title lang="en">Dr. Karl's How Things Work</title>
 	</programme>
@@ -23062,29 +21987,6 @@
 	<programme start="20261128083000 +0000" stop="20261128092000 +0000" channel="ABC">
 		<title lang="en">Wildlife ER</title>
 	</programme>
-	<programme start="20261128092000 +0000" stop="20261128095000 +0000" channel="ABC">
-		<title lang="en">Weird Australia</title>
-	</programme>
-	<programme start="20261128095000 +0000" stop="20261128100000 +0000" channel="ABC">
-		<title lang="en">Common Cause</title>
-	</programme>
-	<programme start="20261128100000 +0000" stop="20261128102500 +0000" channel="ABC">
-		<title lang="en">Bondi Rescue</title>
-	</programme>
-	<programme start="20261128102500 +0000" stop="20261128111000 +0000" channel="ABC">
-		<title lang="en">Ambulance Australia</title>
-		<desc lang="en">Penonton diajak menyaksikan aksi cepat, keputusan kritis, dan tantangan yang dihadapi para tenaga medis dalam menyelamatkan nyawa. Program ini menghadirkan ketegangan, emosi, dan dedikasi tinggi dari para pahlawan medis di lapangan.</desc>
-	</programme>
-	<programme start="20261128111000 +0000" stop="20261128120500 +0000" channel="ABC">
-		<title lang="en">Iconic Australia</title>
-		<desc lang="en">Dari lanskap alam yang menakjubkan hingga warisan budaya dan sejarah yang berpengaruh, program ini menampilkan sisi-sisi unik yang menjadikan Australia dikenal di seluruh dunia.</desc>
-	</programme>
-	<programme start="20261128120500 +0000" stop="20261128130500 +0000" channel="ABC">
-		<title lang="en">Final Rendezvous</title>
-	</programme>
-	<programme start="20261128130500 +0000" stop="20261128133500 +0000" channel="ABC">
-		<title lang="en">ABC Late News Weekend</title>
-	</programme>
 	<programme start="20261128133500 +0000" stop="20261128140500 +0000" channel="ABC">
 		<title lang="en">The World This Week</title>
 	</programme>
@@ -23093,17 +21995,6 @@
 	</programme>
 	<programme start="20261128145500 +0000" stop="20261128152500 +0000" channel="ABC">
 		<title lang="en">Asia News Week</title>
-	</programme>
-	<programme start="20261128152500 +0000" stop="20261128154500 +0000" channel="ABC">
-		<title lang="en">Bondi Rescue</title>
-	</programme>
-	<programme start="20261128154500 +0000" stop="20261128163500 +0000" channel="ABC">
-		<title lang="en">Ambulance Australia</title>
-		<desc lang="en">Penonton diajak menyaksikan aksi cepat, keputusan kritis, dan tantangan yang dihadapi para tenaga medis dalam menyelamatkan nyawa. Program ini menghadirkan ketegangan, emosi, dan dedikasi tinggi dari para pahlawan medis di lapangan.</desc>
-	</programme>
-	<programme start="20261128163500 +0000" stop="20261128173000 +0000" channel="ABC">
-		<title lang="en">Iconic Australia</title>
-		<desc lang="en">Dari lanskap alam yang menakjubkan hingga warisan budaya dan sejarah yang berpengaruh, program ini menampilkan sisi-sisi unik yang menjadikan Australia dikenal di seluruh dunia.</desc>
 	</programme>
 	<programme start="20261128173000 +0000" stop="20261128180000 +0000" channel="ABC">
 		<title lang="en">Dr. Karl's How Things Work</title>
@@ -25379,10 +24270,6 @@
 		<title lang="en">NEW KELUARGA SOMAT</title>
 		<desc lang="en">IKUTI PETUALANGAN SERU KELUARGA PAK SOMAT SAAT MEMULAI HIDUP BARU DI CITEKO! DARI MEMBANGUN WARUNG IMPIAN BU INAH, KEHEBOHAN BERTETANGGA DENGAN CEU KOKOM, HINGGA PERJUANGAN PAK SOMAT MENJADI OJEK ONLINE DEMI KELUARGA. KISAH HANGAT PENUH TAWA DAN PESAN MORAL YANG COCOK UNTUK SEMUA UMUR.</desc>
 	</programme>
-	<programme start="20261128130000 +0000" stop="20261128150000 +0000" channel="MentariTV">
-		<title lang="en">BIOSKOP KELUARGA INDONESIA (PORORO RACING ADVENTURE)</title>
-		<desc lang="en">YUK, IKUT PORORO BALAPAN KERETA SALJU DI NORTHPIA! BERSAMA TEMAN-TEMANNYA, PORORO HARUS BERPACU DENGAN KECEPATAN TINGGI DI LINTASAN ES DAN MENGHADAPI LAWAN-LAWAN YANG TANGGUH. JANGAN LEWATKAN KESERUAN PETUALANGANNYA!</desc>
-	</programme>
 	<programme start="20261128150000 +0000" stop="20261128170000 +0000" channel="MentariTV">
 		<title lang="en">KELUARGA SOMAT</title>
 		<desc lang="en">KELUARGA SOMAT MENCERITAKAN BAHWA KITA HIDUP HARUS SALING BERDAMPINGAN DAN MEMBANTU SATU SAMA LAIN SEBAGAI MASYARAKAT MAUPUN PELAJAR.</desc>
@@ -25575,14 +24462,6 @@
 		<title lang="en">KEJURNAS U19 2026 PUTRA (LIVE)</title>
 		<desc lang="en">saksikan aksi pevoli muda indonesia di kejurnas bola voli antarklub u19 2027</desc>
 	</programme>
-	<programme start="20261128140005 +0000" stop="20261128155105 +0000" channel="Moji">
-		<title lang="en">UEFA CHAMPIONS LEAGUE</title>
-		<desc lang="en">Pertandingan-pertandingannya selalu menyajikan aksi spektakuler, drama tak terduga, dan momen bersejarah yang memikat jutaan penggemar di seluruh dunia.</desc>
-	</programme>
-	<programme start="20261128155105 +0000" stop="20261128171605 +0000" channel="Moji">
-		<title lang="en">ONE FRIDAY FIGHTS 180</title>
-		<desc lang="en">ONE Championship kembali ke Stadion Lumpinee di Bangkok, Thailand, pada 27 November dengan jajaran pertarungan yang tak kalah seru, saat The Inner Circle 40 dan ONE Friday Fights 180 digelar secara langsung pada jam tayang utama di Asia, menampilkan para bintang muda internasional yang bertarung memperebutkan kontrak senilai US$100.000 yang akan mengubah hidup mereka bersama organisasi seni bela diri terbesar di dunia.</desc>
-	</programme>
 	<programme start="20261128171605 +0000" stop="20261128183610 +0000" channel="Moji">
 		<title lang="en">SEA V CUP 2026</title>
 		<desc lang="en">Setiap pertandingan menyajikan aksi cepat, reli-reli menegangkan, serta semangat juang tinggi dari para atlet yang berusaha mengharumkan nama negaranya.</desc>
@@ -25699,10 +24578,6 @@
 		<title lang="en">Merangkai Kisah Indah</title>
 		<desc lang="en">Setiap episode menampilkan kisah nyata maupun fiksi yang mengajarkan nilai-nilai kebaikan, cinta, dan persahabatan, mengajak penonton untuk merenung dan menghargai setiap momen indah dalam hidup.</desc>
 	</programme>
-	<programme start="20261128010000 +0000" stop="20261128030000 +0000" channel="Indosiar">
-		<title lang="en">Luka Yang Tersisa Setelah...</title>
-		<desc lang="en">Zaskia merasa ia adalah wanita yang paling beruntung karena mendapatkan suami sesempurna Danil. Namun ada insiden yang membuat Danil celaka dan meninggal. Dibalik kematian Danil ternyata da kisah yang Zaskia tak tahu keberannya seperti apa.</desc>
-	</programme>
 	<programme start="20261128030000 +0000" stop="20261128040000 +0000" channel="Indosiar">
 		<title lang="en">Best Kiss</title>
 		<desc lang="en">Program spesial ini merangkum momen-momen romantis, penuh emosi, dan tak terlupakan yang menjadi bagian penting dalam alur cerita.</desc>
@@ -25714,13 +24589,6 @@
 	<programme start="20261128043000 +0000" stop="20261128050000 +0000" channel="Indosiar">
 		<title lang="en">Fokus Siang</title>
 		<desc lang="en">Setiap episode menghadirkan laporan mendalam mengenai politik, ekonomi, sosial, dan peristiwa penting lainnya, lengkap dengan analisis dari pakar.</desc>
-	</programme>
-	<programme start="20261128050000 +0000" stop="20261128063000 +0000" channel="Indosiar">
-		<title lang="en">Rahasia Dibalik Suara Rintihan</title>
-		<desc lang="en">Memiliki masa kecil yang menjadikannya trauma, membuat Baskara memiliki pribadi yang misterius. Bahkan istrknya Hana tak tahu bahwa suaminya memiliki rahasia tersebunyi. Suara rintihan perempuan di rumahnya pun menimbulkan pertanyaan</desc>
-	</programme>
-	<programme start="20261128063000 +0000" stop="20261128080000 +0000" channel="Indosiar">
-		<title lang="en">Ujian Pernikahan Awal Bahagia</title>
 	</programme>
 	<programme start="20261128080000 +0000" stop="20261128103000 +0000" channel="Indosiar">
 		<title lang="en">BRI Super League 2026/27</title>
@@ -25737,14 +24605,6 @@
 	<programme start="20261128140000 +0000" stop="20261128160000 +0000" channel="Indosiar">
 		<title lang="en">BRI Super League 2026/27</title>
 		<desc lang="en">BRI Super League 2026/27 mempertemukan 18 klub terbaik Indonesia dalam persaingan panjang menuju gelar juara. Setiap pertandingan menjadi kesempatan bagi klub-klub peserta untuk mengumpulkan poin, memperbaiki posisi klasemen, dan mempertahankan peluang menjadi yang terbaik di kasta tertinggi sepak bola Indonesia.</desc>
-	</programme>
-	<programme start="20261128160000 +0000" stop="20261128183000 +0000" channel="Indosiar">
-		<title lang="en">Vanguard</title>
-		<desc lang="en">Seorang pengusaha, Qin Guo Li, diculik di London dan putrinya berada dalam bahaya. Saat tim keamanan internasional Vanguard ditugaskan untuk proses penyelamatan, mereka tak sengaja menemukan konspirasi nan berbahaya.</desc>
-	</programme>
-	<programme start="20261128183000 +0000" stop="20261128200000 +0000" channel="Indosiar">
-		<title lang="en">Tiger Cage</title>
-		<desc lang="en">Setelah membongkar jaringan narkoba dan kemudian membunuh pemimpin geng tersebut, seorang polisi mulai mencurigai rekan seniornya terlibat dalam perdagangan narkoba bersama pihak Amerika. Ia mulai mengumpulkan bukti, tanpa menyadari bahwa korupsi tersebut sudah mengakar sangat dalam.</desc>
 	</programme>
 	<programme start="20261128200000 +0000" stop="20261128213000 +0000" channel="Indosiar">
 		<title lang="en">Love On Delivery</title>
@@ -26426,14 +25286,6 @@
 		<title lang="en">The Police</title>
 		<desc lang="en">Program acara realitas yang bekerja sama dengan Kepolisian Negara Republik Indonesia untuk mengikuti aksi dan kegiatan kepolisian dalam menjaga keamanan, menangkap pelaku kejahatan, serta memberikan teladan bagi masyarakat.</desc>
 	</programme>
-	<programme start="20261128163000 +0000" stop="20261128174500 +0000" channel="Trans7">
-		<title lang="en">FTV</title>
-		<desc lang="en">Sinema Drama Indonesia yang mengangkat kisah drama romansa, komedi.</desc>
-	</programme>
-	<programme start="20261128174500 +0000" stop="20261128190000 +0000" channel="Trans7">
-		<title lang="en">MotoGP Sprint Race 2026</title>
-		<desc lang="en">Kecepatan, strategi, dan aksi saling menyalip menjadi kunci untuk meraih kemenangan serta tambahan poin kejuaraan dunia.</desc>
-	</programme>
 	<programme start="20261128190000 +0000" stop="20261128193000 +0000" channel="Trans7">
 		<title lang="en">Trans7</title>
 		<desc lang="en">Saluran TV Nasional yang menyiarkan siaran berita, film, serial drama, acara varietas, acara kuis, dan serial televisi anak-anak.</desc>
@@ -26657,14 +25509,6 @@
 	<programme start="20261127230000 +0000" stop="20261128003000 +0000" channel="ANTV">
 		<title lang="en">Radha Mohan</title>
 	</programme>
-	<programme start="20261128003000 +0000" stop="20261128030000 +0000" channel="ANTV">
-		<title lang="en">Cirkus</title>
-		<desc lang="en">Kekacauan terjadi karena suatu kesalahan identitas ketika dua pasang anak kembar yang terpisah sejak lahir secara tak sengaja mengunjungi kota yang sama.</desc>
-	</programme>
-	<programme start="20261128030000 +0000" stop="20261128060000 +0000" channel="ANTV">
-		<title lang="en">Bas Itna Sa Khwaab Hai</title>
-		<desc lang="en">Surya berasal dari sebuah kota kecil dan menganggap Naved Ali sebagai panutannya. Ia melanjutkan kuliah di Mumbai dan mendapat penghargaan dari Naved Ali atas keberaniannya. Surya mulai bekerja bersama Naved Ali, dan saat itulah ia menyadari bahwa panutannya itu tidak seperti yang diklaimnya.</desc>
-	</programme>
 	<programme start="20261128060000 +0000" stop="20261128073000 +0000" channel="ANTV">
 		<title lang="en">Jhanak</title>
 		<desc lang="en">After her mother’s death, Jhanak is forced to marry her cousin Arshi’s fiancé, Aniruddh, to escape her stalker, Tejas. Although Aniruddh and Arshi have been together for seven years, Jhanak enters their lives under distressing circumstances and begins working as a maid in the Bose household. While some family members treat her kindly, others constantly insult and belittle her.</desc>
@@ -26677,21 +25521,9 @@
 		<title lang="en">Suami Pengganti</title>
 		<desc lang="en">Ariana terpaksa menerima pernikahan dengan Saka setelah kisah cintanya di masa lalu berakhir tragis. Meski awalnya merupakan perjodohan, hubungan mereka semakin erat hingga Saka berselingkuh. Di tengah persaingan cinta dan ikatan masa lalu, mampukah Ariana mempertahankan pernikahannya?</desc>
 	</programme>
-	<programme start="20261128104500 +0000" stop="20261128131500 +0000" channel="ANTV">
-		<title lang="en">Khana</title>
-		<desc lang="en">Thakur Surjeet Singh mempercayakan hartanya kepada putra sulungnya Raghuveer dan tidak meninggalkan apa pun untuk Dhurjan, seorang penyembah iblis. Dhurjan bersumpah untuk membalas dendam dan menculik kedua keponakannya, Sapna dan Aarti.</desc>
-	</programme>
 	<programme start="20261128131500 +0000" stop="20261128150000 +0000" channel="ANTV">
 		<title lang="en">Alas Roban The Series</title>
 		<desc lang="en">Serial tersebut akan membawa kisah misteri, kehilangan, serta teror supranatural yang terjadi di jalur legendaris Alas Roban, Jawa Tengah. Alas Roban The Series mengangkat kisah perjuangan seorang ibu bernama Sita yang berusaha membesarkan putrinya, Gendis.</desc>
-	</programme>
-	<programme start="20261128150000 +0000" stop="20261128170000 +0000" channel="ANTV">
-		<title lang="en">Boa Vs Python</title>
-		<desc lang="en">Setelah seekor ular piton hasil rekayasa genetika melarikan diri, seorang ilmuwan diminta untuk membantu membunuhnya dengan melepaskan seekor ular boa raksasa miliknya.</desc>
-	</programme>
-	<programme start="20261128170000 +0000" stop="20261128183000 +0000" channel="ANTV">
-		<title lang="en">Happy Ghost 5</title>
-		<desc lang="en">Sebuah kisah manis tentang seekor anjing wanita muda yang membuat kesepakatan dengan Hantu Bahagia (Raymond Wong) untuk menjadi manusia selama 44 hari. Tetapi setelah hari-hari itu berakhir, dia harus pergi dan bereinkarnasi.</desc>
 	</programme>
 	<programme start="20261128183000 +0000" stop="20261128193000 +0000" channel="ANTV">
 		<title lang="en">Garis Tangan</title>
@@ -26825,10 +25657,6 @@
 		<title lang="en">Yaiba Samurai Legend</title>
 		<desc lang="en">Serial ini mengisahkan Yaiba Kurogane, tokoh utama yang merupakan seorang bocah samurai yang terinspirasi oleh Miyamoto Musashi, seorang ahli pedang dalam kehidupan nyata yang menciptakan aliran Hyoho Niten Ichi-ryu gaya bertarung dengan dua pedang serta menulis buku klasik berjudul The Book of Five Rings tentang strategi militer.</desc>
 	</programme>
-	<programme start="20261128013000 +0000" stop="20261128020000 +0000" channel="RTV">
-		<title lang="en">MTLB Goo!</title>
-		<desc lang="en">Sebuah program talkshow yang menghadirkan berbagai narasumber inspiratif &amp; berkontribusi bagi negeri melalui apa yang mereka lakukan, serta mengedepankan kisah-kisah LUAR BIASA seseorang dengan nilai-nilai luhur bangsa Indonesia.</desc>
-	</programme>
 	<programme start="20261128020000 +0000" stop="20261128033000 +0000" channel="RTV">
 		<title lang="en">Adit Sopo Jarwo</title>
 		<desc lang="en">Kisah persahabatan antara Adit, Dennis, Mitha, dan Devi, bersama dengan Adelya yang kehidupannya penuh petualangan tak terduga</desc>
@@ -26852,10 +25680,6 @@
 	<programme start="20261128103000 +0000" stop="20261128113000 +0000" channel="RTV">
 		<title lang="en">Adit Sopo Jarwo</title>
 		<desc lang="en">Kisah persahabatan antara Adit, Dennis, Mitha, dan Devi, bersama dengan Adelya yang kehidupannya penuh petualangan tak terduga</desc>
-	</programme>
-	<programme start="20261128113000 +0000" stop="20261128133000 +0000" channel="RTV">
-		<title lang="en">Crayon Shinchan The Movie</title>
-		<desc lang="en">Pada tahun 20 dan 23 akan jatuh dua cahaya dari langit. Satu cahaya akan berwarna gelap dan cahaya lainnya akan berwarna putih terang.. Cahaya gelap memiliki kekuatan super yang akan mengganggu kedamaian dan membawa kerusuhan pada dunia</desc>
 	</programme>
 	<programme start="20261128133000 +0000" stop="20261128143000 +0000" channel="RTV">
 		<title lang="en">Shinbi's House</title>
@@ -28148,17 +26972,9 @@
 		<title lang="en">Family Feud, Ep 15</title>
 		<desc lang="en">Steve Harvey memandu dua keluarga yang saling menebak jawaban survei. Mereka berebut peluang pass atau play, dan keluarga pemenang maju ke babak bonus untuk meraih hadiah uang tunai.</desc>
 	</programme>
-	<programme start="20261128020000 +0000" stop="20261128040000 +0000" channel="HITSNow">
-		<title lang="en">American Idol 2026: Top 11</title>
-		<desc lang="en">Sebelas kontestan terbaik tampil membawakan lagu-lagu ikonis untuk menunjukkan kemampuan vokal mereka dan memperebutkan tempat di babak selanjutnya American Idol.</desc>
-	</programme>
 	<programme start="20261128040000 +0000" stop="20261128043000 +0000" channel="HITSNow">
 		<title lang="en">Entertainment Tonight</title>
 		<desc lang="en">Sejak pertama kali diluncurkan, ENTERTAINMENT TONIGHT telah menjadi otoritas terkemuka dalam pemberitaan hiburan terkini. Program ini merupakan majalah berita hiburan terkemuka di dunia yang disiarkan secara nasional.</desc>
-	</programme>
-	<programme start="20261128043000 +0000" stop="20261128053000 +0000" channel="HITSNow">
-		<title lang="en">Hell's Kitchen S25: Revenge</title>
-		<desc lang="en">Dalam episode spesial ini, para chef merayakan 250 tahun Amerika melalui tantangan lima kubah. Satu tim berangkat ke Boston untuk pengalaman berlayar, sementara tim lainnya membuat roti. Kedua tim kemudian menghadapi layanan makan malam yang sulit hingga terjadi lebih dari satu eliminasi.</desc>
 	</programme>
 	<programme start="20261128053000 +0000" stop="20261128070000 +0000" channel="HITSNow">
 		<title lang="en">Survivor S51, Ep 10</title>
@@ -28184,10 +27000,6 @@
 		<title lang="en">Entertainment Tonight</title>
 		<desc lang="en">Sejak pertama kali diluncurkan, ENTERTAINMENT TONIGHT telah menjadi otoritas terkemuka dalam pemberitaan hiburan terkini. Program ini merupakan majalah berita hiburan terkemuka di dunia yang disiarkan secara nasional.</desc>
 	</programme>
-	<programme start="20261128120000 +0000" stop="20261128130000 +0000" channel="HITSNow">
-		<title lang="en">Hell's Kitchen S25: Thumb-Thing (Hits Now)</title>
-		<desc lang="en">Tim merah mendapatkan anggota baru, sementara eliminasi yang menyakitkan menempatkan posisi koki lain di "Hell's Kitchen" dalam risiko serius.</desc>
-	</programme>
 	<programme start="20261128130000 +0000" stop="20261128140000 +0000" channel="HITSNow">
 		<title lang="en">Sheriff Country S2: Maria</title>
 		<desc lang="en">Saat perburuan berbahaya semakin intensif di Deadwater, Mickey berpacu melawan waktu untuk melindungi nyawa yang rentan, sementara luka keluarga yang telah lama terkubur memaksanya untuk menghadapi masa lalu.</desc>
@@ -28207,10 +27019,6 @@
 	<programme start="20261128160000 +0000" stop="20261128170000 +0000" channel="HITSNow">
 		<title lang="en">MasterChef S16: Auditions</title>
 		<desc lang="en">GLOBAL GAUNTLET - Delapan koki rumahan memulai babak audisi yang terinspirasi oleh Eropa, dengan cita rasa dan tradisi dari seluruh benua menjadi sorotan utama.</desc>
-	</programme>
-	<programme start="20261128170000 +0000" stop="20261128180000 +0000" channel="HITSNow">
-		<title lang="en">Shark Tank S18, Ep 2</title>
-		<desc lang="en">Memasuki musim ke-18, para pengusaha mempresentasikan ide bisnis dan produk mereka kepada jajaran investor berpengalaman yang dikenal sebagai Sharks. Mereka harus meyakinkan para investor untuk memberikan modal sekaligus membantu mengembangkan usaha mereka.</desc>
 	</programme>
 	<programme start="20261128180000 +0000" stop="20261128190000 +0000" channel="HITSNow">
 		<title lang="en">Project Runway S22: Wild Side</title>
@@ -28485,10 +27293,6 @@
 	<programme start="20261128163000 +0000" stop="20261128173000 +0000" channel="BTV">
 		<title lang="en">Supercar Championship</title>
 		<desc lang="en">Kejuaraan Supercars 2026 adalah seri balap motor Supercars yang akan datang . Ini akan menjadi penyelenggaraan Kejuaraan Supercars ke-28 dan seri ke-30 di mana Supercars berkompetisi di Kejuaraan Mobil Tur Australia , gelar utama dalam olahraga motor Australia.</desc>
-	</programme>
-	<programme start="20261128173000 +0000" stop="20261128182700 +0000" channel="BTV">
-		<title lang="en">Africa Eco Race 2026</title>
-		<desc lang="en">Africa Eco Race 2026 — Para pembalap menghadapi tantangan ketahanan ekstrem di berbagai lanskap Afrika, memadukan navigasi, keandalan kendaraan, dan stamina fisik dalam salah satu ajang reli terberat.</desc>
 	</programme>
 	<programme start="20261128182700 +0000" stop="20261128183000 +0000" channel="BTV">
 		<title lang="en">Tanah Airku</title>
@@ -28796,21 +27600,9 @@
 		<title lang="en">Jendela Negeri</title>
 		<desc lang="en">Menghadirkan informasi-informasi aktual terkait bagaimana pembinaan pembangunan di daerah, atau isu-isu penting dan menjadi perhatian publik</desc>
 	</programme>
-	<programme start="20261128010000 +0000" stop="20261128020000 +0000" channel="TVRI">
-		<title lang="en">Bikin Asik Aja</title>
-		<desc lang="en">Bikin Asik Aja hadir untuk mengantisipasi hoaxs yang beredar dan obrolan seru bareng Lady Rara, Santi Indra Astuti, Hani Purnawati.</desc>
-	</programme>
 	<programme start="20261128020000 +0000" stop="20261128020300 +0000" channel="TVRI">
 		<title lang="en">Info Terkini</title>
 		<desc lang="en">Tayangan portal berita, terkini dan terpercaya, berita seputar ekonomi, politik, sepak bola, gaya hidup, hukum, hiburan, teknologi dan otomotif.</desc>
-	</programme>
-	<programme start="20261128020300 +0000" stop="20261128023000 +0000" channel="TVRI">
-		<title lang="en">Bermain Matematika</title>
-		<desc lang="en">Program edukasi anak di TVRI Nasional yang dibawakan oleh host Kimberly Georgia dan Kathleen Victoria. Program ini mengajarkan konsep hitung nyata melalui metode konkret, gambar, dan abstrak</desc>
-	</programme>
-	<programme start="20261128023000 +0000" stop="20261128030000 +0000" channel="TVRI">
-		<title lang="en">Mari Menggambar</title>
-		<desc lang="en">Program edukasi anak Indonesia di TVRI yang di bimbing kak Iwan untuk menggambar bersama. Pembawa acara ini berbincang bersama anak-anak tentang berbagai benda atau karakter favorit mereka,</desc>
 	</programme>
 	<programme start="20261128030000 +0000" stop="20261128030300 +0000" channel="TVRI">
 		<title lang="en">Info Terkini</title>
@@ -28832,10 +27624,6 @@
 		<title lang="en">Anak Indonesia</title>
 		<desc lang="en">Salah satu Program Acara TVRI Sumatra Barat dengan mengambil pendekatan edukasi dan hiburan, yang dapat memberikan sisi baik yang bermanfaat bagi perkembangan anak .Memberikan motivasi dan inspirasi kepada anak agar lebih kreatif, berprestasi dan berbudaya</desc>
 	</programme>
-	<programme start="20261128043000 +0000" stop="20261128050000 +0000" channel="TVRI">
-		<title lang="en">Belajar Bersama Bahasa Inggris</title>
-		<desc lang="en">Program edukasi yang membantu pemirsa meningkatkan kemampuan bahasa Inggris melalui materi pelajaran, kosakata, dan percakapan sehari-hari.</desc>
-	</programme>
 	<programme start="20261128050000 +0000" stop="20261128060000 +0000" channel="TVRI">
 		<title lang="en">Berita Siang</title>
 		<desc lang="en">Berita Siang menyajikan berita terbaru nasional dan internasional, mencakup politik, ekonomi, sosial, serta berbagai peristiwa penting melalui laporan yang informatif dan terkini.</desc>
@@ -28856,14 +27644,6 @@
 		<title lang="en">Info Terkini</title>
 		<desc lang="en">Tayangan portal berita, terkini dan terpercaya, berita seputar ekonomi, politik, sepak bola, gaya hidup, hukum, hiburan, teknologi dan otomotif.</desc>
 	</programme>
-	<programme start="20261128090300 +0000" stop="20261128093000 +0000" channel="TVRI">
-		<title lang="en">Jajan Story</title>
-		<desc lang="en">Program kuliner TVRI yang mengajak penonton menjelajahi beragam jajanan khas Indonesia, mengenal cita rasa, keunikan, serta cerita di balik kuliner tradisional dan jajanan populer dari berbagai daerah.</desc>
-	</programme>
-	<programme start="20261128093000 +0000" stop="20261128100000 +0000" channel="TVRI">
-		<title lang="en">Extra Time Cinta Mengejar Mimpi</title>
-		<desc lang="en">Kisah perjuangan seorang pesepak bola muda daerah dalam meraih impian menembus Timnas Indonesia. Di tengah persaingan, persahabatan, dan tantangan, hadir pula kisah cinta serta rahasia yang mewarnai perjalanannya.</desc>
-	</programme>
 	<programme start="20261128100000 +0000" stop="20261128100300 +0000" channel="TVRI">
 		<title lang="en">Info Terkini</title>
 		<desc lang="en">Tayangan portal berita, terkini dan terpercaya, berita seputar ekonomi, politik, sepak bola, gaya hidup, hukum, hiburan, teknologi dan otomotif.</desc>
@@ -28875,13 +27655,6 @@
 	<programme start="20261128110000 +0000" stop="20261128120000 +0000" channel="TVRI">
 		<title lang="en">Berita Petang</title>
 		<desc lang="en">Program berita petang yang menyajikan perkembangan terbaru dari dalam dan luar negeri serta berbagai peristiwa penting.</desc>
-	</programme>
-	<programme start="20261128120000 +0000" stop="20261128123000 +0000" channel="TVRI">
-		<title lang="en">Wajah Negeri</title>
-		<desc lang="en">Program yang menampilkan beragam wajah Indonesia melalui kehidupan masyarakat, budaya, tradisi, potensi daerah, serta kisah inspiratif dari berbagai penjuru Nusantara.</desc>
-	</programme>
-	<programme start="20261128123000 +0000" stop="20261128130000 +0000" channel="TVRI">
-		<title lang="en">Rumah Cahaya</title>
 	</programme>
 	<programme start="20261128130000 +0000" stop="20261128140000 +0000" channel="TVRI">
 		<title lang="en">TVRI Klasik: Pondokan</title>
@@ -28898,10 +27671,6 @@
 	<programme start="20261128163000 +0000" stop="20261128170000 +0000" channel="TVRI">
 		<title lang="en">Berita Malam</title>
 		<desc lang="en">Program berita malam yang menyajikan informasi terkini, laporan, dan ulasan berbagai peristiwa nasional maupun internasional.</desc>
-	</programme>
-	<programme start="20261128170000 +0000" stop="20261128180000 +0000" channel="TVRI">
-		<title lang="en">Playback</title>
-		<desc lang="en">PLAYBACK di TVRI ngobrol2 tentang musik dan sekalian bernyanyi</desc>
 	</programme>
 	<programme start="20261128180000 +0000" stop="20261128183000 +0000" channel="TVRI">
 		<title lang="en">Sportpedia</title>
@@ -29479,41 +28248,21 @@
 		<title lang="en">V+ Live 3</title>
 		<desc lang="en">Channel ini menayangkan program olahraga, pertandingan unggulan.</desc>
 	</programme>
-	<programme start="20261128015500 +0000" stop="20261128040000 +0000" channel="VLIVE3">
-		<title lang="en">PRO Futsal League 2026/27: Bintang Timur Surabaya vs Nanzaby FC Kepri</title>
-		<desc lang="en">Bintang Timur Surabaya membawa pengalaman dan kualitas serangan, sementara Nanzaby FC Kepri berusaha memberikan perlawanan melalui kerja sama tim yang solid dan serangan balik cepat.</desc>
-	</programme>
 	<programme start="20261128040000 +0000" stop="20261128042500 +0000" channel="VLIVE3">
 		<title lang="en">V+ Live 3</title>
 		<desc lang="en">Channel ini menayangkan program olahraga, pertandingan unggulan.</desc>
-	</programme>
-	<programme start="20261128042500 +0000" stop="20261128063000 +0000" channel="VLIVE3">
-		<title lang="en">PRO Futsal League 2026/27: Proton FC Kuningan vs Unggul FC Malang</title>
-		<desc lang="en">Proton FC Kuningan berusaha menunjukkan kemampuan dan semangat sebagai pendatang baru, sementara Unggul FC Malang mengandalkan pengalaman kompetisi dan permainan terorganisasi untuk meraih keunggulan.</desc>
 	</programme>
 	<programme start="20261128063000 +0000" stop="20261128065500 +0000" channel="VLIVE3">
 		<title lang="en">V+ Live 3</title>
 		<desc lang="en">Channel ini menayangkan program olahraga, pertandingan unggulan.</desc>
 	</programme>
-	<programme start="20261128065500 +0000" stop="20261128090000 +0000" channel="VLIVE3">
-		<title lang="en">PRO Futsal League 2026/27: Mimika FC vs Cosmo JNE Jakarta</title>
-		<desc lang="en">Mimika FC berusaha mengandalkan kekuatan fisik dan semangat juang tim, sementara Cosmo JNE Jakarta memiliki pengalaman, kedisiplinan taktik, serta kombinasi serangan yang baik.</desc>
-	</programme>
 	<programme start="20261128090000 +0000" stop="20261128092500 +0000" channel="VLIVE3">
 		<title lang="en">V+ Live 3</title>
 		<desc lang="en">Channel ini menayangkan program olahraga, pertandingan unggulan.</desc>
 	</programme>
-	<programme start="20261128092500 +0000" stop="20261128113000 +0000" channel="VLIVE3">
-		<title lang="en">PRO Futsal League 2026/27: Pangsuma FC Kalbar vs Kuda Laut Nusantara Jakarta</title>
-		<desc lang="en">Pangsuma FC Kalbar mengandalkan koordinasi tim dan kekuatan serangan, sementara Kuda Laut Nusantara Jakarta berusaha memberikan perlawanan melalui permainan disiplin dan serangan cepat.</desc>
-	</programme>
 	<programme start="20261128113000 +0000" stop="20261128115500 +0000" channel="VLIVE3">
 		<title lang="en">V+ Live 3</title>
 		<desc lang="en">Channel ini menayangkan program olahraga, pertandingan unggulan.</desc>
-	</programme>
-	<programme start="20261128115500 +0000" stop="20261128140000 +0000" channel="VLIVE3">
-		<title lang="en">PRO Futsal League 2026/27: Halus FC Jakarta vs Blacksteel FC Papua</title>
-		<desc lang="en">Halus FC Jakarta mengandalkan kerja sama tim dan kombinasi serangan, sementara Blacksteel FC Papua membawa pengalaman kompetisi dan kekuatan fisik dalam pertandingan ini.</desc>
 	</programme>
 	<programme start="20261128140000 +0000" stop="20261128160000 +0000" channel="VLIVE3">
 		<title lang="en">V+ Live 3</title>
@@ -29687,29 +28436,17 @@
 		<title lang="en">V+ Live 3</title>
 		<desc lang="en">Channel ini menayangkan program olahraga, pertandingan unggulan.</desc>
 	</programme>
-	<programme start="20261127224600 +0000" stop="20261128003200 +0000" channel="Originals">
-		<title lang="en">Northern Borders</title>
-		<desc lang="en">Northern Borders' mengisahkan tentang Austen Kittredge yang berusia sepuluh tahun, yang dikirim oleh ayahnya untuk tinggal di pertanian kakek-neneknya di Vermont. Di sana, ia mengalami petualangan liar dan mengungkap rahasia keluarga yang telah lama terpendam. Ceritanya berlatar tahun 1956, dan Austen merasakan pertanian itu sebagai tempat yang penuh dengan orang-orang eksentrik, terutama kakek-neneknya yang keras kepala, yang pernikahan mereka yang penuh masalah dikenal sebagai Perang Empat Puluh Tahun. Awalnya merasa terjebak di rumah tangga yang retak ini, Austen muda berencana untuk segera pergi, tetapi akhirnya terdampar tanpa pilihan selain beradaptasi dan bertahan. Sebuah kisah pendewasaan yang lucu dan terkadang mengejutkan, 'Northern Borders' membangkitkan nuansa liar Vermont, keindahannya yang luar biasa, masa lalu yang kelam, dan aura pesona.</desc>
-	</programme>
 	<programme start="20261128003200 +0000" stop="20261128003500 +0000" channel="Originals">
 		<title lang="en">24 Hours With Cole Sprouse</title>
 	</programme>
 	<programme start="20261128003500 +0000" stop="20261128004000 +0000" channel="Originals">
 		<title lang="en">24 Hours With A$Ap Ferg</title>
 	</programme>
-	<programme start="20261128004000 +0000" stop="20261128023100 +0000" channel="Originals">
-		<title lang="en">Animal Kingdom</title>
-		<desc lang="en">A seventeen-year-old navigates his survival amongst an explosive criminal family and the detective who thinks he can save him.</desc>
-	</programme>
 	<programme start="20261128023100 +0000" stop="20261128023400 +0000" channel="Originals">
 		<title lang="en">24 Hours With Katy Perry</title>
 	</programme>
 	<programme start="20261128023400 +0000" stop="20261128024500 +0000" channel="Originals">
 		<title lang="en">24 Hours With Ellie Goulding</title>
-	</programme>
-	<programme start="20261128024500 +0000" stop="20261128041000 +0000" channel="Originals">
-		<title lang="en">High Rise Life The Movie</title>
-		<desc lang="en">Selama bertahun-tahun, sekelompok teman telah melakukan perjalanan musim panas tahunan ke Laholm. Tahun ini, mereka ingin pergi ke tempat lain, setidaknya semua orang kecuali Ulf, yang memaksa yang lain untuk ikut dalam perjalanan tersebut - dengan mengatakan bahwa dia mengidap kanker.</desc>
 	</programme>
 	<programme start="20261128041000 +0000" stop="20261128041900 +0000" channel="Originals">
 		<title lang="en">73 Questions With Emma Stone</title>
@@ -29723,10 +28460,6 @@
 	<programme start="20261128043900 +0000" stop="20261128044600 +0000" channel="Originals">
 		<title lang="en">73 Questions With D. Radcliffe</title>
 	</programme>
-	<programme start="20261128044600 +0000" stop="20261128063200 +0000" channel="Originals">
-		<title lang="en">Peter Bell 2: The Czar Crown</title>
-		<desc lang="en">Pietje Bell dituduh mencuri jam dan dipenjara, lalu kabur membuktikan dirinya tak bersalah. Ia melawan penjahat Stark dan menggagalkan rencana pencurian mahkota bersama gengnya.</desc>
-	</programme>
 	<programme start="20261128063200 +0000" stop="20261128080300 +0000" channel="Originals">
 		<title lang="en">Legendary Voyages</title>
 	</programme>
@@ -29735,9 +28468,6 @@
 	</programme>
 	<programme start="20261128080500 +0000" stop="20261128081700 +0000" channel="Originals">
 		<title lang="en">73 Questions With Daisy Ridley</title>
-	</programme>
-	<programme start="20261128081700 +0000" stop="20261128094200 +0000" channel="Originals">
-		<title lang="en">Good People</title>
 	</programme>
 	<programme start="20261128094200 +0000" stop="20261128095000 +0000" channel="Originals">
 		<title lang="en">73 Questions With Hailey Bieber</title>
@@ -29755,28 +28485,17 @@
 	<programme start="20261128113500 +0000" stop="20261128114400 +0000" channel="Originals">
 		<title lang="en">73 Questions With Emma Stone</title>
 	</programme>
-	<programme start="20261128114400 +0000" stop="20261128133000 +0000" channel="Originals">
-		<title lang="en">An Innocent Kiss</title>
-	</programme>
 	<programme start="20261128133000 +0000" stop="20261128133800 +0000" channel="Originals">
 		<title lang="en">73 Questions With G. Rodriguez</title>
 	</programme>
 	<programme start="20261128133800 +0000" stop="20261128134900 +0000" channel="Originals">
 		<title lang="en">7 Riverdale Fans Explain Why...</title>
 	</programme>
-	<programme start="20261128134900 +0000" stop="20261128151200 +0000" channel="Originals">
-		<title lang="en">Epiphany</title>
-		<desc lang="en">Epiphany mengisahkan Teresa, seorang remaja yang berjuang menghadapi kehilangan ibunya serta hubungan yang renggang dengan ayahnya. Ia kemudian tinggal bersama neneknya yang selama ini jauh darinya. Dalam perjalanan mengungkap rahasia keluarganya, Teresa menghadapi berbagai konflik emosional yang membantunya memahami arti keluarga, pengampunan, dan proses menemukan jati dirinya sendiri.</desc>
-	</programme>
 	<programme start="20261128151200 +0000" stop="20261128151600 +0000" channel="Originals">
 		<title lang="en">24 Hours With A$Ap Ferg</title>
 	</programme>
 	<programme start="20261128151600 +0000" stop="20261128152100 +0000" channel="Originals">
 		<title lang="en">24 Hours With A$Ap Ferg</title>
-	</programme>
-	<programme start="20261128152100 +0000" stop="20261128164700 +0000" channel="Originals">
-		<title lang="en">Mad Genius</title>
-		<desc lang="en">Mason Wells, seorang programmer berbakat dengan pemikiran yang tidak biasa, berhasil mengembangkan teknologi revolusioner yang memungkinkan manusia terhubung dalam dunia bawah sadar yang sama. Penemuannya menarik perhatian pihak-pihak berpengaruh yang ingin memanfaatkan teknologi tersebut demi kepentingan mereka sendiri. Ketika batas antara realitas dan dunia pikiran semakin kabur, Mason harus menghadapi konspirasi, ancaman, dan pertanyaan mendalam mengenai kesadaran, kebebasan, serta dampak dari sebuah inovasi yang melampaui batas kemampuan manusia. Mad Genius memadukan fiksi ilmiah, thriller psikologis, dan misteri dalam sebuah kisah yang penuh ketegangan.</desc>
 	</programme>
 	<programme start="20261128164700 +0000" stop="20261128165100 +0000" channel="Originals">
 		<title lang="en">4 Celebrities: Serial Cheaters</title>
@@ -29799,10 +28518,6 @@
 	</programme>
 	<programme start="20261128185000 +0000" stop="20261128185800 +0000" channel="Originals">
 		<title lang="en">73 Questions With Hailey Bieber</title>
-	</programme>
-	<programme start="20261128185800 +0000" stop="20261128203100 +0000" channel="Originals">
-		<title lang="en">Forest Warrior</title>
-		<desc lang="en">Seorang pria gunung yang dapat berubah bentuk dan sekelompok anak-anak bekerja sama untuk melindungi hutan ajaib dari penebang pohon jahat.</desc>
 	</programme>
 	<programme start="20261128203100 +0000" stop="20261128215000 +0000" channel="Originals">
 		<title lang="en">Legendary Voyages</title>
@@ -30060,10 +28775,6 @@
 		<title lang="en">Gaspol</title>
 		<desc lang="en">Program acara seputar Hari raya.</desc>
 	</programme>
-	<programme start="20261128013000 +0000" stop="20261128030000 +0000" channel="SCTV">
-		<title lang="en">Ratu Es Cintanya Bikin Shock</title>
-		<desc lang="en">Pasokan es batu Kayla (Shanice Margaretha) mencair ketika Ibunya menurunkan daya listrik dan membuat Kayla kebingungan. Akhirnya Kayla mendatangi sebuah lemari pendingin yang ada di kafe dan tanpa izin memasukkan es batu miliknya. Namun Kayla malah dipergoki oleh Bisma (Masaji Wijayanto) dan dikira sebagai maling.</desc>
-	</programme>
 	<programme start="20261128030000 +0000" stop="20261128050000 +0000" channel="SCTV">
 		<title lang="en">SCTV FTV Pagi</title>
 		<desc lang="en">Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik.</desc>
@@ -30087,10 +28798,6 @@
 	<programme start="20261128141500 +0000" stop="20261128160000 +0000" channel="SCTV">
 		<title lang="en">Kesetiaan</title>
 		<desc lang="en">Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik.</desc>
-	</programme>
-	<programme start="20261128160000 +0000" stop="20261128173000 +0000" channel="SCTV">
-		<title lang="en">FTV Primetime</title>
-		<desc lang="en">Menghadirkan FTV dengan judul‑unik dan cerita ringan yang berbasis romantis/komedi sehingga cocok sebagai hiburan malam.</desc>
 	</programme>
 	<programme start="20261128173000 +0000" stop="20261128193000 +0000" channel="SCTV">
 		<title lang="en">Premier League (L)</title>
@@ -30206,51 +28913,21 @@
 		<title lang="en">SCTV</title>
 		<desc lang="en">SCTV adalah stasiun televisi nasional asal Indonesia ðŸ‡®ðŸ‡© yang menayangkan beragam program hiburan, berita, dan olahraga untuk seluruh kalangan pemirsa.</desc>
 	</programme>
-	<programme start="20261127224700 +0000" stop="20261128002700 +0000" channel="BuddyStar">
-		<title lang="en">School Of Magical Animals</title>
-		<desc lang="en">Ida harus pindah ke sekolah baru, di mana ia segera menyadari para siswa bersikap tidak ramah satu sama lain. Namun, semua itu berubah ketika seorang guru baru, Miss Cornfield, mulai mengajarkan mereka tentang nilai persahabatan dan keajaiban.</desc>
-	</programme>
 	<programme start="20261128002700 +0000" stop="20261128021300 +0000" channel="BuddyStar">
 		<title lang="en">House Of Wonder</title>
 		<desc lang="en">Dipandu dengan gaya yang menyenangkan dan penuh rasa ingin tahu, setiap episode menghadirkan inovasi desain rumah yang luar biasa sekaligus memberikan wawasan edukatif bagi seluruh keluarga.</desc>
-	</programme>
-	<programme start="20261128021300 +0000" stop="20261128040300 +0000" channel="BuddyStar">
-		<title lang="en">School Of Magical Animals 3 (Buddy Star)</title>
-		<desc lang="en">Anak-anak dengan teman-teman hewan ajaib di Sekolah Winterstein mengalami petualangan yang mencakup hutan dan peragaan busana, bertemu kucing sombong dan buaya vegan sambil menjalin persahabatan dan cinta pertama.</desc>
 	</programme>
 	<programme start="20261128040300 +0000" stop="20261128054800 +0000" channel="BuddyStar">
 		<title lang="en">Space Racers</title>
 		<desc lang="en">Bergabunglah bersama para murid di Stardust Space Academy saat mereka menjalani berbagai misi untuk mempelajari fakta-fakta baru sambil bersenang-senang. Ditemani karakter-karakter yang menarik dan menyenangkan, termasuk pemimpin Space Racers dan Hawk.</desc>
 	</programme>
-	<programme start="20261128054800 +0000" stop="20261128073400 +0000" channel="BuddyStar">
-		<title lang="en">Dragon Rider (Buddy Star)</title>
-		<desc lang="en">Seekor naga perak muda bekerja sama dengan roh gunung dan seorang anak yatim piatu dalam perjalanan melintasi Himalaya untuk mencari Lingkar Surga.</desc>
-	</programme>
-	<programme start="20261128073400 +0000" stop="20261128091400 +0000" channel="BuddyStar">
-		<title lang="en">Legends Of Oz: Dorothy's Return (Buddy Star)</title>
-	</programme>
 	<programme start="20261128091400 +0000" stop="20261128112600 +0000" channel="BuddyStar">
 		<title lang="en">House Of Wonder</title>
 		<desc lang="en">Dipandu dengan gaya yang menyenangkan dan penuh rasa ingin tahu, setiap episode menghadirkan inovasi desain rumah yang luar biasa sekaligus memberikan wawasan edukatif bagi seluruh keluarga.</desc>
 	</programme>
-	<programme start="20261128112600 +0000" stop="20261128130000 +0000" channel="BuddyStar">
-		<title lang="en">Dragon Girl</title>
-		<desc lang="en">Sara -seorang pengungsi muda yang sedang dalam pelarian- berteman dengan seekor naga muda yang hilang, dan bekerja sama dengan seorang kutu buku dan bertempur melawan administrator sekolah, polisi, dan gerombolan pengganggu saat upaya mereka untuk mengembalikan naga itu berubah menjadi petualangan seumur hidup.</desc>
-	</programme>
-	<programme start="20261128130000 +0000" stop="20261128144800 +0000" channel="BuddyStar">
-		<title lang="en">Dragon Girl</title>
-		<desc lang="en">Sara -seorang pengungsi muda yang sedang dalam pelarian- berteman dengan seekor naga muda yang hilang, dan bekerja sama dengan seorang kutu buku dan bertempur melawan administrator sekolah, polisi, dan gerombolan pengganggu saat upaya mereka untuk mengembalikan naga itu berubah menjadi petualangan seumur hidup.</desc>
-	</programme>
-	<programme start="20261128144800 +0000" stop="20261128163800 +0000" channel="BuddyStar">
-		<title lang="en">Windcatcher (Buddy Star)</title>
-	</programme>
 	<programme start="20261128163800 +0000" stop="20261128182100 +0000" channel="BuddyStar">
 		<title lang="en">Space Racers</title>
 		<desc lang="en">Bergabunglah bersama para murid di Stardust Space Academy saat mereka menjalani berbagai misi untuk mempelajari fakta-fakta baru sambil bersenang-senang. Ditemani karakter-karakter yang menarik dan menyenangkan, termasuk pemimpin Space Racers dan Hawk.</desc>
-	</programme>
-	<programme start="20261128182100 +0000" stop="20261128201800 +0000" channel="BuddyStar">
-		<title lang="en">Least Of These: Christmas Story</title>
-		<desc lang="en">Kisah Natal yang menawan tentang harapan, pengampunan, dan iman yang berpusat di sekitar seorang ibu tunggal, putrinya yang berusia tujuh tahun, dan Sinterklas dari Salvation Army.</desc>
 	</programme>
 	<programme start="20261128201800 +0000" stop="20261128220400 +0000" channel="BuddyStar">
 		<title lang="en">House Of Wonder</title>
@@ -30503,21 +29180,6 @@
 	<programme start="20261127234400 +0000" stop="20261128014500 +0000" channel="Superrix">
 		<title lang="en">Deadly Secrets: The Confession</title>
 	</programme>
-	<programme start="20261128014500 +0000" stop="20261128033500 +0000" channel="Superrix">
-		<title lang="en">8 Slices</title>
-	</programme>
-	<programme start="20261128033500 +0000" stop="20261128053300 +0000" channel="Superrix">
-		<title lang="en">Fatman</title>
-		<desc lang="en">Sinterklas yang gaduh dan tidak ortodoks berjuang untuk menyelamatkan bisnisnya yang sedang menurun. Sementara itu, Billy, seorang anak berusia 12 tahun yang terabaikan dan dewasa sebelum waktunya, menyewa pembunuh bayaran untuk membunuh Sinterklas setelah menerima sebongkah batu bara di kaus kakinya.</desc>
-	</programme>
-	<programme start="20261128053300 +0000" stop="20261128073800 +0000" channel="Superrix">
-		<title lang="en">Lies We Tell</title>
-		<desc lang="en">Seorang pewaris perempuan yang yatim piatu terpaksa menerima warisan kelam keluarganya.</desc>
-	</programme>
-	<programme start="20261128073800 +0000" stop="20261128092800 +0000" channel="Superrix">
-		<title lang="en">Dog Patrol</title>
-		<desc lang="en">Dalam petualangan liburan yang menegangkan, Samuel dan anjingnya, Athena, menghadapi bos mafia yang licik demi menyelamatkan Natal. Dengan bantuan Sheriff Jacobs, yang diperankan oleh peraih Oscar Cuba Gooding Jr., keberaniannya menjadi kunci untuk mewujudkan akhir yang meriah.</desc>
-	</programme>
 	<programme start="20261128092800 +0000" stop="20261128111100 +0000" channel="Superrix">
 		<title lang="en">Whispering Shadows: Watcher</title>
 		<desc lang="en">Seorang perantara dari sebuah organisasi kriminal disewa oleh seorang bos kriminal untuk melindungi putrinya selama perjalanan ke kota untuk merayakan ulang tahunnya.</desc>
@@ -30529,20 +29191,8 @@
 		<title lang="en">Lost Souls: The Return</title>
 		<desc lang="en">“The Return” adalah single kedua dari album “Lost Souls”.</desc>
 	</programme>
-	<programme start="20261128145300 +0000" stop="20261128163000 +0000" channel="Superrix">
-		<title lang="en">The Plot To Kill My Mother</title>
-		<desc lang="en">Seorang wanita muda tanpa sadar berada dalam program perlindungan saksi federal setelah ibunya dibunuh. Ia pun mempertanyakan segala hal dan akhirnya memutuskan untuk keluar dari perlindungan guna menemukan si pelaku.</desc>
-	</programme>
 	<programme start="20261128163000 +0000" stop="20261128184300 +0000" channel="Superrix">
 		<title lang="en">Deadly Secrets: The Confession</title>
-	</programme>
-	<programme start="20261128184300 +0000" stop="20261128203600 +0000" channel="Superrix">
-		<title lang="en">I'll Be Next Door For Christmas</title>
-		<desc lang="en">Karena selalu merasa malu dengan perayaan Natal keluarganya yang berlebihan, seorang gadis remaja menyusun rencana rumit untuk menghindari orang tuanya ketika pacarnya yang tinggal jauh berencana datang mengunjunginya.</desc>
-	</programme>
-	<programme start="20261128203600 +0000" stop="20261128223000 +0000" channel="Superrix">
-		<title lang="en">Dead Trigger</title>
-		<desc lang="en">Sebuah virus misterius telah membunuh miliaran manusia dan mengubah banyak di antara mereka menjadi zombie haus darah. Pemerintah yang tak mampu menghentikan virus itu menciptakan permainan video 'Dead Trigger'.</desc>
 	</programme>
 	<programme start="20261128223000 +0000" stop="20261129001400 +0000" channel="Superrix">
 		<title lang="en">I Know Where Lizzie Is</title>
@@ -30638,31 +29288,16 @@
 		<title lang="en">Death Squad</title>
 		<desc lang="en">Ketika semua jalur komunikasi terputus dengan sebuah fasilitas penelitian ilmiah rahasia yang berlokasi di bekas laboratorium biokimia Uni Soviet, sebuah perusahaan militer swasta dibentuk untuk memasuki fasilitas tersebut guna mencari dan mengevakuasi dokter kepala.</desc>
 	</programme>
-	<programme start="20261128021900 +0000" stop="20261128042600 +0000" channel="Cineedge">
-		<title lang="en">The Grey</title>
-	</programme>
 	<programme start="20261128042600 +0000" stop="20261128061300 +0000" channel="Cineedge">
 		<title lang="en">Assault On VA-33</title>
-	</programme>
-	<programme start="20261128061300 +0000" stop="20261128075400 +0000" channel="Cineedge">
-		<title lang="en">Debt Collectors</title>
-		<desc lang="en">Sepasang penagih utang didorong ke dalam situasi yang sangat berbahaya, mengejar berbagai orang rendahan sambil juga menghindari gembong pendendam. -Samuel Goldwyn Films-</desc>
 	</programme>
 	<programme start="20261128075400 +0000" stop="20261128094900 +0000" channel="Cineedge">
 		<title lang="en">Deadly Vendetta</title>
 		<desc lang="en">Ketika seorang petugas pemasyarakatan ditemukan tewas di apartemennya, polisi menduga apakah seorang mantan narapidana membalas dendam padanya; namun, segera terungkap bahwa pembunuhan tersebut mungkin tidak terkait dengan pekerjaannya, setelah polisi mengungkap keterlibatan korban dalam segitiga cinta yang berbahaya</desc>
 	</programme>
-	<programme start="20261128094900 +0000" stop="20261128114000 +0000" channel="Cineedge">
-		<title lang="en">Sleepless</title>
-		<desc lang="en">Seorang petugas yang memiliki hubungan dengan dunia kriminal menjelajahi sebuah klub malam untuk mencari putranya yang diculik.</desc>
-	</programme>
 	<programme start="20261128114000 +0000" stop="20261128131600 +0000" channel="Cineedge">
 		<title lang="en">Deadly Vendetta</title>
 		<desc lang="en">Ketika seorang petugas pemasyarakatan ditemukan tewas di apartemennya, polisi menduga apakah seorang mantan narapidana membalas dendam padanya; namun, segera terungkap bahwa pembunuhan tersebut mungkin tidak terkait dengan pekerjaannya, setelah polisi mengungkap keterlibatan korban dalam segitiga cinta yang berbahaya</desc>
-	</programme>
-	<programme start="20261128131600 +0000" stop="20261128143800 +0000" channel="Cineedge">
-		<title lang="en">Fire Twister</title>
-		<desc lang="en">Sebuah pusaran api buatan manusia melanda Los Angeles, meninggalkan kota itu dalam keadaan hancur berantakan. Namun, belum semuanya hilang ketika sekelompok orang asing bersatu untuk menghentikan kehancuran tersebut.</desc>
 	</programme>
 	<programme start="20261128143800 +0000" stop="20261128161800 +0000" channel="Cineedge">
 		<title lang="en">Mercenary for Justice</title>
@@ -30675,10 +29310,6 @@
 	<programme start="20261128180400 +0000" stop="20261128193800 +0000" channel="Cineedge">
 		<title lang="en">The Gardener</title>
 		<desc lang="en">Seorang imigran yang menjalani kehidupan yang tenang sebagai tukang kebun di sebuah rumah bangsawan di Inggris harus mengandalkan keterampilan lama untuk menyelamatkan keluarga tempat dia bekerja dari para penyerbu rumah.</desc>
-	</programme>
-	<programme start="20261128193800 +0000" stop="20261128213900 +0000" channel="Cineedge">
-		<title lang="en">Torpedo</title>
-		<desc lang="en">Torpedo atau U-235 mengisahkan sekelompok pejuang perlawanan Belgia yang mendapat misi rahasia untuk mencuri kapal selam Jerman bermuatan uranium dan membawanya ke Amerika Serikat. Dalam perjalanan, mereka harus menghadapi serangan pasukan Nazi, penyamaran yang berisiko, serta ancaman mematikan di tengah lautan. Terinspirasi dari peristiwa nyata, film ini menghadirkan perpaduan aksi, ketegangan, dan drama perang yang intens.</desc>
 	</programme>
 	<programme start="20261128213900 +0000" stop="20261128232200 +0000" channel="Cineedge">
 		<title lang="en">Edison</title>
@@ -30967,10 +29598,6 @@
 		<title lang="en">Red Snow</title>
 		<desc lang="en">Seorang novelis roman vampir yang sedang berjuang harus mempertahankan diri dari vampir dalam kehidupan nyata selama Natal di Lake Tahoe.</desc>
 	</programme>
-	<programme start="20261127221500 +0000" stop="20261128001500 +0000" channel="HitsMovies">
-		<title lang="en">Love Story</title>
-		<desc lang="en">Ranti dan Galih, dua desa berbeda, saling jatuh cinta dan berencana menikah. Namun, penduduk desa melarang mereka karena percaya jika kedua desa disatukan oleh pernikahan, bencana akan datang.</desc>
-	</programme>
 	<programme start="20261128001500 +0000" stop="20261128021500 +0000" channel="HitsMovies">
 		<title lang="en">Megamind</title>
 		<desc lang="en">Si jenius jahat Megamind akhirnya mengalahkan musuh bebuyutannya, Metro Man, tetapi ia ditinggalkan tanpa tujuan di dunia yang bebas pahlawan super.</desc>
@@ -30978,33 +29605,6 @@
 	<programme start="20261128021500 +0000" stop="20261128041500 +0000" channel="HitsMovies">
 		<title lang="en">Stop! Or My Mom Will Shoot</title>
 		<desc lang="en">Ibu seorang sersan polisi yang tangguh dan suka memerintah datang mengunjunginya dan mulai mencampuri kehidupan dan kariernya.</desc>
-	</programme>
-	<programme start="20261128041500 +0000" stop="20261128061500 +0000" channel="HitsMovies">
-		<title lang="en">Four Christmases</title>
-		<desc lang="en">Sepasang suami istri kesulitan mengunjungi keempat orang tua mereka yang bercerai pada hari Natal.</desc>
-	</programme>
-	<programme start="20261128061500 +0000" stop="20261128080000 +0000" channel="HitsMovies">
-		<title lang="en">Bad Teacher</title>
-	</programme>
-	<programme start="20261128080000 +0000" stop="20261128100000 +0000" channel="HitsMovies">
-		<title lang="en">Love Story</title>
-		<desc lang="en">Ranti dan Galih, dua desa berbeda, saling jatuh cinta dan berencana menikah. Namun, penduduk desa melarang mereka karena percaya jika kedua desa disatukan oleh pernikahan, bencana akan datang.</desc>
-	</programme>
-	<programme start="20261128100000 +0000" stop="20261128120000 +0000" channel="HitsMovies">
-		<title lang="en">Mamma Mia! (Hits Movies)</title>
-		<desc lang="en">Donna, seorang pengusaha perhotelan independen, sedang mempersiapkan pernikahan putrinya dengan bantuan dua teman lama. Sementara itu, Sophie, sang pengantin yang bersemangat, punya rencana. Ia mengundang tiga pria dari masa lalu ibunya dengan harapan bertemu ayah kandungnya.</desc>
-	</programme>
-	<programme start="20261128120000 +0000" stop="20261128144500 +0000" channel="HitsMovies">
-		<title lang="en">Apollo 13 (Hits Movies)</title>
-		<desc lang="en">NASA harus merancang strategi untuk mengembalikan Apollo 13 ke Bumi dengan selamat setelah pesawat ruang angkasa tersebut mengalami kerusakan internal besar-besaran yang membahayakan nyawa ketiga astronot di dalamnya.</desc>
-	</programme>
-	<programme start="20261128144500 +0000" stop="20261128170000 +0000" channel="HitsMovies">
-		<title lang="en">Constantine (Hits Movies)</title>
-		<desc lang="en">Detektif Angela mendatangi Constantine, seorang pemburu iblis, untuk membantunya menyelidiki kematian misterius saudara kembarnya. Saat penyelidikannya semakin mendalam, Constantine menyadari bahwa para iblis sedang berusaha memasuki dunia manusia.</desc>
-	</programme>
-	<programme start="20261128170000 +0000" stop="20261128190000 +0000" channel="HitsMovies">
-		<title lang="en">Love Story</title>
-		<desc lang="en">Ranti dan Galih, dua desa berbeda, saling jatuh cinta dan berencana menikah. Namun, penduduk desa melarang mereka karena percaya jika kedua desa disatukan oleh pernikahan, bencana akan datang.</desc>
 	</programme>
 	<programme start="20261128190000 +0000" stop="20261128211500 +0000" channel="HitsMovies">
 		<title lang="en">Mamma Mia!</title>
